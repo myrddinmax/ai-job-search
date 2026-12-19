@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>VozForense — Comparación forense de hablantes</title>
+<style>
+:root{--dub:#b03a2e;--ind:#1f5fa8;--bg:#f4f5f7;--card:#fff;--muted:#666}
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:#222;font-size:14px}
+header{background:#1c2833;color:#fff;padding:10px 18px;display:flex;align-items:center;gap:18px}
+header h1{font-size:18px;margin:0}header .st{font-size:12px;opacity:.85}
+nav{display:flex;gap:2px;background:#2c3e50;padding:0 12px}nav button{background:none;border:0;color:#ddd;padding:10px 14px;cursor:pointer;font-size:14px}
+nav button.on{background:var(--bg);color:#000;border-radius:6px 6px 0 0}
+main{padding:16px;max-width:1300px;margin:auto}.card{background:var(--card);border-radius:8px;padding:14px 16px;margin-bottom:14px;box-shadow:0 1px 3px #0002}
+h2{font-size:16px;margin:0 0 10px}label{display:block;font-size:12px;color:var(--muted);margin-top:6px}
+input,select,textarea{width:100%;padding:6px;border:1px solid #bbb;border-radius:4px;font-size:14px}
+.row{display:flex;gap:12px;flex-wrap:wrap}.row>*{flex:1;min-width:180px}
+button.b{background:#2471a3;color:#fff;border:0;border-radius:4px;padding:7px 14px;cursor:pointer;margin-top:8px}
+button.b:disabled{background:#999}button.sec{background:#7f8c8d}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #ddd;padding:4px 6px;text-align:left;vertical-align:top}
+.tag{display:inline-block;padding:2px 8px;border-radius:10px;color:#fff;font-weight:600;font-size:12px}
+.tag.dubitada{background:var(--dub)}.tag.indubitada{background:var(--ind)}
+.alert{background:#fdecea;border-left:5px solid #c0392b;padding:8px 10px;margin:6px 0;font-weight:600}
+.warn{background:#fef5e7;border-left:5px solid #e67e22;padding:6px 10px;margin:4px 0}
+.ok{background:#e9f7ef;border-left:5px solid #27ae60;padding:6px 10px;margin:4px 0}
+.lrbox{font-size:20px;padding:12px;border:2px solid #1c2833;border-radius:8px;background:#fafafa}
+.muted{color:var(--muted);font-size:12px}img.plot{max-width:100%;border:1px solid #ddd;margin:6px 0}
+.hidden{display:none}.spec{width:100%;cursor:crosshair}pre{white-space:pre-wrap;font-size:11px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+</style>
+</head>
+<body>
+<header><h1>VozForense</h1><span class="st" id="status">…</span><span class="st" id="curcase"></span></header>
+<nav id="nav">
+ <button data-t="casos" class="on">1. Casos</button><button data-t="muestras">2. Muestras</button>
+ <button data-t="refs">3. Población de referencia</button><button data-t="analisis">4. Análisis</button>
+ <button data-t="params">Parámetros</button><button data-t="audit">Auditoría</button><button data-t="ayuda">Ayuda</button>
+</nav>
+<main>
+<section id="t-casos">
+ <div class="card"><h2>Nuevo caso</h2>
+  <div class="row"><div><label>Expediente N.º</label><input id="c-number"></div><div><label>Carátula</label><input id="c-title"></div><div><label>Juzgado / Fiscalía</label><input id="c-court"></div></div>
+  <div class="row"><div><label>Perito</label><input id="c-expert"></div><div><label>Matrícula</label><input id="c-lic"></div><div><label>Notas</label><input id="c-notes"></div></div>
+  <button class="b" onclick="createCase()">Crear caso</button></div>
+ <div class="card"><h2>Casos</h2><table id="cases"></table></div>
+</section>
+
+<section id="t-muestras" class="hidden">
+ <div class="cols">
+ <div class="card" style="border-top:6px solid var(--ind)"><h2><span class="tag indubitada">INDUBITADA</span> cargar muestra de origen conocido</h2>
+  <label>Etiqueta</label><input id="i-label" placeholder="p.ej. Toma de voz 1">
+  <label>Procedencia y acreditación del origen (obligatorio)</label><textarea id="i-prov" rows="2" placeholder="Cómo se obtuvo y cómo se acreditó la identidad del hablante"></textarea>
+  <label>Archivo</label><input type="file" id="i-file"><button class="b" onclick="upload('indubitada')">Cargar indubitada</button></div>
+ <div class="card" style="border-top:6px solid var(--dub)"><h2><span class="tag dubitada">DUBITADA</span> cargar muestra cuestionada</h2>
+  <label>Etiqueta</label><input id="d-label" placeholder="p.ej. Audio WhatsApp 1">
+  <label>Procedencia / cadena de custodia (obligatorio)</label><textarea id="d-prov" rows="2" placeholder="Origen, soporte, acta de secuestro, etc."></textarea>
+  <label>Archivo</label><input type="file" id="d-file"><button class="b" onclick="upload('dubitada')">Cargar dubitada</button></div>
+ </div>
+ <div id="upmsg"></div>
+ <div class="card"><h2>Muestras del caso</h2><div id="samples"></div></div>
+ <div class="card hidden" id="viewer"><h2 id="v-title"></h2>
+  <audio id="v-audio" controls style="width:100%"></audio>
+  <div class="row"><div><label>Desde (s)</label><input id="v-t0" type="number" value="0" step="0.5"></div><div><label>Hasta (s, 0 = fin)</label><input id="v-t1" type="number" value="0" step="0.5"></div>
+  <div><label>Espectrograma</label><select id="v-narrow"><option value="0">Banda ancha</option><option value="1">Banda estrecha</option></select></div><div><button class="b" onclick="loadSpec()">Ver / zoom</button></div></div>
+  <img id="v-spec" class="spec plot"><p class="muted">Clic en el espectrograma para posicionar el reproductor. Regiones del hablante de interés (diarización manual), una por línea "inicio-fin" en segundos. Vacío = todo el audio.</p>
+  <div class="row"><div><label>Regiones</label><textarea id="v-regions" rows="3"></textarea></div><div><label>Canal (estéreo; vacío = mezcla)</label><input id="v-ch" type="number" min="0"></div></div>
+  <button class="b" onclick="saveRegions()">Guardar selección y reprocesar</button><div id="v-q"></div></div>
+</section>
+
+<section id="t-refs" class="hidden">
+ <div class="card"><h2>Poblaciones de referencia / calibraciones disponibles</h2><div id="refs"></div></div>
+ <div class="card"><h2>Construir población de referencia y calibrar</h2>
+  <p class="muted">Carpeta con una subcarpeta por hablante (≥ 2 grabaciones c/u, mínimo 10 hablantes, recomendado ≥ 30). Debe ser comparable al caso: sexo, idioma/variedad y condición de canal. Para simular un canal (p.ej. WhatsApp) transcodifique el corpus con ese códec antes de calibrar.</p>
+  <div class="row"><div><label>Carpeta del corpus</label><input id="r-folder" placeholder="C:\corpus\es_py_masculino"></div><div><label>Nombre</label><input id="r-name"></div></div>
+  <div class="row"><div><label>Condición acústica</label><input id="r-cond" placeholder="WhatsApp Opus vs toma directa"></div><div><label>Sexo</label><select id="r-sex"><option>masculino</option><option>femenino</option><option>mixto</option></select></div>
+  <div><label>Idioma / variedad</label><input id="r-lang" value="español"></div><div><label>Recorte de habla neta (s, opcional: igualar a la dubitada)</label><input id="r-crop" type="number"></div></div>
+  <button class="b" onclick="buildRef()">Construir y validar</button><div id="r-prog"></div></div>
+</section>
+
+<section id="t-analisis" class="hidden">
+ <div class="card"><h2>Nueva comparación</h2>
+  <div class="cols"><div><b style="color:var(--dub)">Dubitada(s)</b><div id="a-dub"></div></div><div><b style="color:var(--ind)">Indubitada(s)</b><div id="a-ind"></div></div></div>
+  <label>Población de referencia / calibración</label><select id="a-ref"></select>
+  <label><input type="checkbox" id="a-ack" style="width:auto"> Declaro haber revisado manualmente las alertas de integridad (silencios digitales / discontinuidades) de las muestras.</label>
+  <button class="b" onclick="runCompare()">Ejecutar comparación</button></div>
+ <div id="result"></div>
+ <div class="card"><h2>Análisis previos</h2><table id="analyses"></table></div>
+</section>
+
+<section id="t-params" class="hidden"><div class="card"><h2>Parámetros del caso (todo cambio queda registrado y figura en el informe)</h2><div id="params"></div>
+ <h2 style="margin-top:14px">Desviaciones registradas</h2><table id="devs"></table></div></section>
+
+<section id="t-audit" class="hidden"><div class="card"><h2>Registro de auditoría (append-only, encadenado por hash)</h2><div id="audit"></div></div></section>
+
+<section id="t-ayuda" class="hidden"><div class="card"><h2>Flujo de trabajo</h2>
+<ol><li>Crear caso.</li><li>Cargar indubitada(s) y dubitada(s), documentando procedencia. Se calcula SHA-256 y el original queda en solo lectura.</li>
+<li>Revisar control de calidad; seleccionar regiones del hablante de interés si hay otros hablantes.</li>
+<li>Elegir una población de referencia calibrada comparable al caso (o construirla).</li><li>Ejecutar comparación, revisar alertas y divergencias.</li><li>Generar informe PDF/DOCX.</li></ol>
+<p><b>Interpretación.</b> El sistema informa una razón de verosimilitud (LR): cuánto más probables son los resultados bajo Hp (mismo hablante) que bajo Hd (otro hablante de la población). No es la probabilidad de que la voz pertenezca a una persona. La probabilidad posterior requiere una probabilidad previa que corresponde al juzgador.</p></div></section>
+</main>
+<script>
+let CASE=null, CUR=null, SAMPLES=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function api(u,o={}){const r=await fetch(u,o);if(!r.ok){let t=await r.text();try{t=JSON.parse(t).detail}catch(e){}throw new Error(t)}return r.headers.get('content-type')?.includes('json')?r.json():r}
+document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>tab(b.dataset.t));
+function tab(t){document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.t==t));document.querySelectorAll('main>section').forEach(s=>s.classList.toggle('hidden',s.id!='t-'+t));
+ if(t=='refs')loadRefs();if(t=='audit')loadAudit();if(t!='casos'&&t!='refs'&&t!='audit'&&t!='ayuda'&&!CASE){alert('Seleccione o cree un caso primero');tab('casos')}else if(CASE)loadCase()}
+async function init(){const s=await api('/api/status');$('status').innerHTML=`v${s.version} · ${s.models_ok?'✔ modelos verificados':'✖ '+esc(s.models_msg)} · auditoría ${s.audit_ok?'íntegra':'⚠ ALTERADA'} · datos: ${esc(s.data_dir)}`;loadCases()}
+async function loadCases(){const cs=await api('/api/cases');$('cases').innerHTML='<tr><th>Expediente</th><th>Carátula</th><th>Perito</th><th>Creado (UTC)</th><th></th></tr>'+cs.map(c=>`<tr><td>${esc(c.number)}</td><td>${esc(c.title)}</td><td>${esc(c.expert)}</td><td>${c.created_utc}</td><td><button class="b" onclick="openCase('${c.id}')">Abrir</button></td></tr>`).join('')}
+async function createCase(){const b={number:$('c-number').value,title:$('c-title').value,court:$('c-court').value,expert:$('c-expert').value,expert_license:$('c-lic').value,notes:$('c-notes').value};
+ if(!b.number||!b.expert)return alert('Expediente y perito son obligatorios');const r=await api('/api/cases',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});openCase(r.id)}
+async function openCase(id){CASE=id;await loadCase();tab('muestras')}
+async function loadCase(){const d=await api('/api/cases/'+CASE);CUR=d;SAMPLES=d.samples;$('curcase').textContent='Caso: '+d.case.number+' — '+d.case.title;renderSamples();renderParams();renderAnalysisForm()}
+function qhtml(p){if(!p)return'<i>sin procesar</i>';const q=p.quality;let h=`<span class="muted">dur ${q.duration_s}s · habla neta <b>${q.net_speech_s}s</b> · SNR ${q.snr_db??'n/d'} dB · BW ~${q.effective_bandwidth_hz} Hz · pico ${q.peak_dbfs} dBFS</span>`;
+ h+=q.blocking.map(b=>`<div class="alert">⛔ ${esc(b)}</div>`).join('')+q.warnings.map(w=>`<div class="warn">⚠ ${esc(w)}</div>`).join('')+p.integrity.flags.map(f=>`<div class="alert">Integridad: ${esc(f)}</div>`).join('');return h}
+function renderSamples(){$('samples').innerHTML='<table><tr><th>Rol</th><th>Etiqueta / archivo</th><th>SHA-256</th><th>Calidad</th><th></th></tr>'+SAMPLES.map(s=>`<tr><td><span class="tag ${s.role}">${s.role.toUpperCase()}</span></td><td><b>${esc(s.label)}</b><br>${esc(s.original_name)}<br><span class="muted">${esc((s.probe||{}).codec||'')}</span></td><td class="muted" style="font-family:monospace;font-size:11px">${s.sha256.slice(0,32)}<br>${s.sha256.slice(32)}</td><td>${qhtml(s.processed)}</td><td><button class="b sec" onclick="view('${s.id}')">Ver / seleccionar</button></td></tr>`).join('')+'</table>'}
+async function upload(role){const p=role=='dubitada'?'d':'i';const f=$(p+'-file').files[0];if(!f)return alert('Seleccione un archivo');if(!$(p+'-prov').value.trim())return alert('La procedencia es obligatoria');
+ const fd=new FormData();fd.append('role',role);fd.append('label',$(p+'-label').value||f.name);fd.append('provenance',$(p+'-prov').value);fd.append('file',f);$('upmsg').innerHTML='<div class="warn">Procesando… (hash, VAD, calidad, embeddings, análisis fonético)</div>';
+ try{await api(`/api/cases/${CASE}/samples`,{method:'POST',body:fd});$('upmsg').innerHTML='<div class="ok">Muestra ingresada y procesada.</div>';$(p+'-file').value='';await loadCase()}catch(e){$('upmsg').innerHTML=`<div class="alert">${esc(e.message)}</div>`}}
+let VS=null;function view(id){VS=SAMPLES.find(s=>s.id==id);$('viewer').classList.remove('hidden');$('v-title').innerHTML=`<span class="tag ${VS.role}">${VS.role.toUpperCase()}</span> ${esc(VS.label)}`;$('v-audio').src=`/api/samples/${id}/audio`;
+ $('v-regions').value=(VS.regions||[]).map(r=>r.join('-')).join('\n');$('v-ch').value=VS.channel??'';$('v-t0').value=0;$('v-t1').value=0;$('v-q').innerHTML=qhtml(VS.processed);loadSpec();$('viewer').scrollIntoView()}
+function loadSpec(){$('v-spec').src=`/api/samples/${VS.id}/spectrogram?narrow=${$('v-narrow').value}&t0=${$('v-t0').value}&t1=${$('v-t1').value}&_=${Date.now()}`}
+$('v-spec').onclick=e=>{const r=e.target.getBoundingClientRect();const fr=(e.clientX-r.left)/r.width;const t0=+$('v-t0').value;let t1=+$('v-t1').value;const dur=$('v-audio').duration||0;if(!t1)t1=dur;
+ const L=0.08,R=0.9;const t=t0+Math.max(0,Math.min(1,(fr-L)/(R-L)))*(t1-t0);$('v-audio').currentTime=t;$('v-audio').play()}
+async function saveRegions(){const regs=$('v-regions').value.split('\n').map(l=>l.trim()).filter(Boolean).map(l=>l.split('-').map(Number));const ch=$('v-ch').value===''?null:+$('v-ch').value;
+ try{const p=await api(`/api/samples/${VS.id}/regions`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({regions:regs,channel:ch})});$('v-q').innerHTML=qhtml(p);await loadCase();loadSpec()}catch(e){alert(e.message)}}
+async function loadRefs(){const rs=await api('/api/references');$('refs').innerHTML=rs.length?'<table><tr><th>Nombre</th><th>Condición</th><th>Sexo / idioma</th><th>Hablantes</th><th>EER</th><th>Cllr (VC)</th><th>Cllr min</th><th>Sanidad</th><th>Dossier</th></tr>'+rs.map(r=>`<tr><td>${esc(r.name)} <span class="muted">(${r.origin})</span></td><td>${esc(r.condition)}</td><td>${esc(r.sex)} / ${esc(r.language)}</td><td>${r.n_speakers}</td><td>${(r.metrics.eer*100).toFixed(2)} %</td><td>${r.metrics.cllr_cv?.toFixed(3)}</td><td>${r.metrics.cllr_min.toFixed(3)}</td><td>${r.sanity_ok?'✔':'✖'}</td><td><a target="_blank" href="/api/references/${r.id}/dossier_validacion.pdf">PDF</a> · <a target="_blank" href="/api/references/${r.id}/tippett.png">Tippett</a> · <a target="_blank" href="/api/references/${r.id}/det.png">DET</a></td></tr>`+(r.warnings||[]).map(w=>`<tr><td colspan=9><div class="warn">${esc(w)}</div></td></tr>`).join('')).join('')+'</table>':'<div class="alert">No hay ninguna población de referencia calibrada. Sin calibración el sistema NO emite LR.</div>';return rs}
+async function buildRef(){const b={folder:$('r-folder').value,name:$('r-name').value||'sin nombre',condition:$('r-cond').value,sex:$('r-sex').value,language:$('r-lang').value,crop_s:$('r-crop').value?+$('r-crop').value:null};
+ const {job}=await api('/api/references',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});const t=setInterval(async()=>{const j=await api('/api/jobs/'+job);$('r-prog').innerHTML=`<div class="${j.error?'alert':'warn'}">${esc(j.error||j.msg)} — ${(j.p*100).toFixed(0)} %</div>`;if(j.done){clearInterval(t);if(!j.error){$('r-prog').innerHTML='<div class="ok">Población construida y validada.</div>';loadRefs()}}},1500)}
+async function renderAnalysisForm(){const ck=r=>SAMPLES.filter(s=>s.role==r).map(s=>`<label><input type="checkbox" style="width:auto" value="${s.id}" class="ck-${r}"> ${esc(s.label)} (${s.processed?s.processed.quality.net_speech_s+' s':'sin procesar'})</label>`).join('')||'<i>ninguna</i>';
+ $('a-dub').innerHTML=ck('dubitada');$('a-ind').innerHTML=ck('indubitada');const rs=await api('/api/references');$('a-ref').innerHTML='<option value="">— ninguna (no se emitirá LR) —</option>'+rs.map(r=>`<option value="${r.id}">${esc(r.name)} · ${esc(r.condition)} · ${esc(r.sex)} · EER ${(r.metrics.eer*100).toFixed(1)}%</option>`).join('');
+ $('analyses').innerHTML='<tr><th>Fecha UTC</th><th>Dubitadas</th><th>Indubitadas</th><th>log10 LR</th><th></th></tr>'+CUR.analyses.map(a=>`<tr><td>${a.created_utc}</td><td>${esc(a.dub.join(', '))}</td><td>${esc(a.indub.join(', '))}</td><td>${a.lr?a.lr.log10lr.toFixed(2):'<b>no emitido</b>'}</td><td><button class="b sec" onclick="showAnalysis('${a.id}')">Ver</button></td></tr>`).join('')}
+async function runCompare(){const g=c=>[...document.querySelectorAll('.ck-'+c+':checked')].map(x=>x.value);$('result').innerHTML='<div class="card warn">Analizando…</div>';
+ try{const r=await api(`/api/cases/${CASE}/compare`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({dubitadas:g('dubitada'),indubitadas:g('indubitada'),reference_id:$('a-ref').value||null,integrity_review_ack:$('a-ack').checked})});renderResult(r);loadCase()}catch(e){$('result').innerHTML=`<div class="card alert">${esc(e.message)}</div>`}}
+async function showAnalysis(id){renderResult(await api('/api/analyses/'+id))}
+function renderResult(r){let h='<div class="card"><h2>Resultado del análisis '+r.id+'</h2>';h+=r.blocking.map(b=>`<div class="alert">⛔ ${esc(b)}</div>`).join('');
+ if(r.lr){h+=`<div class="lrbox">log10 LR = <b>${r.lr.log10lr.toFixed(2)}</b> &nbsp; (IC 95 %: ${r.lr.ci95_log10[0].toFixed(2)} a ${r.lr.ci95_log10[1].toFixed(2)})<br><b>${esc(r.lr.verbal)}</b></div><p>${esc(r.lr.statement)}</p>`;
+  if(r.asv.capped)h+='<div class="warn">El valor fue truncado al máximo que sostiene la validación.</div>';
+  h+=`<img class="plot" src="/api/analyses/${r.id}/plot/lr"><img class="plot" src="/api/analyses/${r.id}/plot/tippett">`;
+  h+=`<details><summary>Ilustración del teorema de Bayes (corresponde al juzgador, NO al perito)</summary><p class="muted">Sólo como ilustración: si el juzgador asignara una probabilidad previa p a Hp, la posterior sería p·LR/(p·LR+1−p).</p><label>Probabilidad previa ingresada explícitamente</label><input id="prior" type="number" min="0" max="1" step="0.01"><button class="b sec" onclick="bayes(${r.lr.log10lr})">Calcular ilustración</button><div id="post"></div></details>`}
+ else h+='<div class="alert">NO SE EMITE CONCLUSIÓN (razón de verosimilitud no disponible).</div>';
+ if(r.asv)h+=`<p class="muted">Coseno ${r.asv.cosine}${r.asv.as_norm_score!==undefined?' · AS-Norm '+r.asv.as_norm_score:''}</p>`;
+ h+='<h2>Alertas</h2>'+(r.alerts.map(a=>`<div class="warn">${esc(a)}</div>`).join('')||'<i>ninguna</i>');
+ h+='<h2>Análisis fonético-acústico (apoyo y control)</h2><table><tr><th>Parámetro</th><th style="color:var(--dub)">Dubitada</th><th style="color:var(--ind)">Indubitada</th><th>Dif. en desv. poblacionales</th></tr>'+r.phonetic.rows.map(x=>`<tr><td>${x.label}</td><td>${x.dubitada??'—'}</td><td>${x.indubitada??'—'}</td><td>${x.z_pob??'—'}</td></tr>`).join('')+`</table><p class="muted">${esc(r.phonetic.note)} ${r.phonetic.mahalanobis_diag??''}</p>`;
+ h+=`<div class="cols"><img class="plot" src="/api/analyses/${r.id}/plot/f0"><img class="plot" src="/api/analyses/${r.id}/plot/f1f2"></div>`;
+ h+='<h2>Limitaciones</h2><ul>'+r.limitations.map(l=>`<li>${esc(l)}</li>`).join('')+'</ul>';
+ h+=`<a class="b" style="text-decoration:none;display:inline-block" href="/api/analyses/${r.id}/report.pdf">Informe PDF</a> <a class="b" style="text-decoration:none;display:inline-block" href="/api/analyses/${r.id}/report.docx">Informe DOCX</a></div>`;$('result').innerHTML=h;$('result').scrollIntoView()}
+function bayes(l10){const p=+$('prior').value;if(!(p>0&&p<1))return;const lr=Math.pow(10,l10);const post=p*lr/(p*lr+1-p);$('post').innerHTML=`<div class="warn">Ilustración: con previa ${p} (asignada por quien la ingresa, no por el perito), la posterior sería ${post.toFixed(4)}. Este valor NO forma parte de la conclusión pericial.</div>`}
+function renderParams(){const s=CUR.settings,d=CUR.defaults;$('params').innerHTML='<table><tr><th>Parámetro</th><th>Por defecto</th><th>Actual</th><th>Nuevo valor</th><th>Justificación</th><th></th></tr>'+Object.keys(d).map(k=>`<tr><td>${k}</td><td>${d[k]}</td><td>${s[k]!=d[k]?'<b style="color:#c0392b">'+s[k]+'</b>':s[k]}</td><td><input id="p-${k}"></td><td><input id="pr-${k}"></td><td><button class="b sec" onclick="setParam('${k}')">Aplicar</button></td></tr>`).join('')+'</table>';
+ $('devs').innerHTML='<tr><th>UTC</th><th>Parámetro</th><th>Anterior</th><th>Nuevo</th><th>Justificación</th></tr>'+CUR.deviations.map(x=>`<tr><td>${x.ts_utc}</td><td>${x.key}</td><td>${x.old}</td><td>${x.new}</td><td>${esc(x.reason)}</td></tr>`).join('')}
+async function setParam(k){try{await api(`/api/cases/${CASE}/settings`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key:k,value:$('p-'+k).value,reason:$('pr-'+k).value})});loadCase()}catch(e){alert(e.message)}}
+async function loadAudit(){const a=await api('/api/audit'+(CASE?'?case_id='+CASE:''));$('audit').innerHTML=(a.verified?'<div class="ok">Cadena de hashes verificada: el registro no fue alterado.</div>':'<div class="alert">EL REGISTRO DE AUDITORÍA FUE ALTERADO</div>')+'<table><tr><th>UTC</th><th>Operación</th><th>Detalle</th><th>Hash</th></tr>'+a.entries.slice().reverse().map(e=>`<tr><td>${e.ts_utc}</td><td>${e.operation}</td><td><pre>${esc(JSON.stringify(e.details))}</pre></td><td class="muted">${e.hash.slice(0,16)}</td></tr>`).join('')+'</table>'}
+init();
+</script>
+</body>
+</html>

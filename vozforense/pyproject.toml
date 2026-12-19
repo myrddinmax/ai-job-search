@@ -1,0 +1,13 @@
+[project]
+name = "vozforense"
+version = "1.0.0"
+description = "Comparación forense de hablantes (dubitada vs indubitada) en el marco de razón de verosimilitud"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+strict = true
+ignore_missing_imports = true

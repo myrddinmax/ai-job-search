@@ -1,0 +1,13 @@
+# Versiones fijadas (instalación reproducible). Python 3.11–3.13.
+numpy==2.5.3
+scipy==1.18.1
+sherpa-onnx==2.0.4
+praat-parselmouth==0.4.7
+python-docx==1.2.0
+reportlab==5.0.1
+fastapi==0.168.3
+uvicorn==0.54.0
+python-multipart==0.0.32
+pydantic==2.13.5
+imageio-ffmpeg==0.8.2
+matplotlib==3.11.2

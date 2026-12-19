@@ -1,0 +1,67 @@
+name: VozForense — build Windows
+
+on:
+  push:
+    paths:
+      - "vozforense/**"
+      - ".github/workflows/vozforense-windows.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: vozforense
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dependencias
+        run: python -m pip install -r requirements-dev.txt
+      - name: Modelos (descarga fijada por SHA-256)
+        run: python scripts/fetch_models.py
+      - name: Corpus de prueba de sanidad (voces reales etiquetadas)
+        run: |
+          git clone --depth 1 https://github.com/csukuangfj/sr-data ../sr-data
+          python - <<'PY'
+          import shutil, pathlib
+          src = pathlib.Path("../sr-data"); dst = pathlib.Path("../sanity_corpus")
+          for f in src.rglob("*.wav"):
+              spk = f.name.split("_")[0] if "3d-speaker" in str(f) else f.name.split("-")[0]
+              (dst / spk).mkdir(parents=True, exist_ok=True); shutil.copy(f, dst / spk / f.name)
+          PY
+      - name: Tests (núcleo estadístico + sanidad + integración)
+        env:
+          VF_TEST_CORPUS: ${{ github.workspace }}/sanity_corpus
+        run: python -m pytest -v
+      - name: Poblaciones de referencia por defecto (OpenSLR 61, español rioplatense)
+        continue-on-error: true
+        run: python scripts/build_default_reference.py ../ref_work references
+      - name: Empaquetar (PyInstaller)
+        run: |
+          ADD_REFS=""
+          if [ -d references ]; then ADD_REFS="--add-data references;references"; fi
+          pyinstaller --noconfirm --clean --name VozForense --icon NONE \
+            --add-data "models;models" --add-data "vozforense/static;vozforense/static" $ADD_REFS \
+            --collect-all sherpa_onnx --collect-all parselmouth --collect-all imageio_ffmpeg \
+            --collect-data reportlab --collect-data docx --collect-data matplotlib \
+            --hidden-import uvicorn.logging --hidden-import uvicorn.loops.auto --hidden-import uvicorn.protocols.http.auto \
+            --hidden-import uvicorn.protocols.websockets.auto --hidden-import uvicorn.lifespan.on \
+            run_vozforense.py
+      - name: Autotest del ejecutable
+        run: ./dist/VozForense/VozForense.exe --selftest
+      - name: Documentación junto al ejecutable
+        run: |
+          cp README.md dist/VozForense/LEAME.md
+          cp -r docs dist/VozForense/docs
+          if [ -d references ]; then mkdir -p dist/VozForense/dossiers && for d in references/*/; do cp "$d/dossier_validacion.pdf" "dist/VozForense/dossiers/$(basename $d).pdf" || true; done; fi
+          printf '@echo off\r\ncd /d "%%~dp0"\r\nVozForense.exe\r\n' > dist/VozForense/Iniciar_VozForense.bat
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VozForense-Windows-x64
+          path: vozforense/dist/VozForense
+          retention-days: 90
