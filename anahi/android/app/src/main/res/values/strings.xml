@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Anahí</string>
+  <string name="app_tagline">Fuerza que florece</string>
+  <string name="health_rationale">Anahí lee tu peso, sueño y pasos de Health Connect para personalizar tus recomendaciones. Podés revocar el permiso cuando quieras.</string>
+</resources>

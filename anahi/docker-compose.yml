@@ -1,0 +1,16 @@
+# docker compose up -d   → servidor en http://localhost:8080
+# Para conectar ChatGPT hace falta una URL HTTPS pública: descomentá el servicio "tunel"
+# (Cloudflare Tunnel, gratis) y poné esa URL en PUBLIC_URL.
+services:
+  anahi:
+    build: .
+    restart: unless-stopped
+    ports: ["8080:8080"]
+    env_file: [server/.env]
+    volumes: ["anahi-data:/data"]
+  # tunel:
+  #   image: cloudflare/cloudflared:latest
+  #   restart: unless-stopped
+  #   command: tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN}
+volumes:
+  anahi-data:

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HTTP sin cifrar se permite a nivel de sistema solo para poder usar un servidor propio en la red de casa.
+     La app (Remote.checkServerUrl) rechaza http:// hacia cualquier dirección que no sea local o privada. -->
+<network-security-config>
+  <base-config cleartextTrafficPermitted="true">
+    <trust-anchors><certificates src="system" /></trust-anchors>
+  </base-config>
+</network-security-config>

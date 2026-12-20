@@ -1,0 +1,1449 @@
+{
+ "_doc": "Keyframes del maniquí 3D de Anahí. Cada segmento usa [elevación, azimut] en grados en el marco del cuerpo: elevación 0 = hacia abajo, 90 = horizontal, 180 = hacia arriba; azimut 0 = adelante, 90 = hacia afuera, 180 = hacia atrás. trunk = inclinación del torso hacia adelante. pitch = rotación global (90 = boca abajo, -90 = boca arriba). ground: 'feet' (pies al piso), 'lowest' (punto más bajo al piso), número (altura de la pelvis) o {hands: y} (manos a altura y). t = fase 0..1 del ciclo.",
+ "version": 1,
+ "motions": {
+  "squat": {
+   "duration": 3.2,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Posición inicial",
+     "breath": "Inhalá y activá el abdomen",
+     "trunk": 0,
+     "thigh": [
+      0,
+      8
+     ],
+     "shin": [
+      0,
+      8
+     ],
+     "arm": [
+      85,
+      10
+     ],
+     "fore": [
+      88,
+      10
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Bajada controlada",
+     "breath": "Mantené el aire abajo",
+     "trunk": 38,
+     "thigh": [
+      92,
+      20
+     ],
+     "shin": [
+      36,
+      178
+     ],
+     "arm": [
+      85,
+      10
+     ],
+     "fore": [
+      92,
+      10
+     ]
+    }
+   ]
+  },
+  "squat_barbell": {
+   "duration": 3.4,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Barra sobre los trapecios",
+     "breath": "Inhalá y bloqueá el tronco",
+     "trunk": 0,
+     "thigh": [
+      0,
+      8
+     ],
+     "shin": [
+      0,
+      8
+     ],
+     "arm": [
+      70,
+      125
+     ],
+     "fore": [
+      165,
+      175
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Bajada a paralelo",
+     "breath": "Retené el aire",
+     "trunk": 40,
+     "thigh": [
+      92,
+      20
+     ],
+     "shin": [
+      36,
+      178
+     ],
+     "arm": [
+      75,
+      140
+     ],
+     "fore": [
+      150,
+      178
+     ]
+    }
+   ]
+  },
+  "hinge": {
+   "duration": 3.4,
+   "frames": [
+    {
+     "t": 0,
+     "label": "De pie, peso en los talones",
+     "breath": "Inhalá",
+     "trunk": 0,
+     "thigh": [
+      0,
+      4
+     ],
+     "shin": [
+      0,
+      4
+     ],
+     "arm": [
+      4,
+      0
+     ],
+     "fore": [
+      4,
+      0
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Cadera atrás, espalda neutra",
+     "breath": "Retené el aire",
+     "trunk": 78,
+     "thigh": [
+      18,
+      4
+     ],
+     "shin": [
+      4,
+      180
+     ],
+     "arm": [
+      0,
+      0
+     ],
+     "fore": [
+      0,
+      0
+     ],
+     "rootZ": -0.12
+    }
+   ]
+  },
+  "lunge": {
+   "duration": 3.2,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Postura dividida",
+     "breath": "Inhalá",
+     "trunk": 0,
+     "thighL": [
+      22,
+      0
+     ],
+     "shinL": [
+      2,
+      180
+     ],
+     "thighR": [
+      24,
+      180
+     ],
+     "shinR": [
+      24,
+      180
+     ],
+     "footR": [
+      48,
+      0
+     ],
+     "footL": [
+      90,
+      0
+     ],
+     "arm": [
+      5,
+      60
+     ],
+     "fore": [
+      8,
+      40
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Rodilla trasera cerca del piso",
+     "breath": "Exhalá al subir",
+     "trunk": 4,
+     "thighL": [
+      86,
+      0
+     ],
+     "shinL": [
+      6,
+      180
+     ],
+     "thighR": [
+      8,
+      180
+     ],
+     "shinR": [
+      88,
+      180
+     ],
+     "footR": [
+      35,
+      0
+     ],
+     "footL": [
+      90,
+      0
+     ],
+     "arm": [
+      5,
+      60
+     ],
+     "fore": [
+      8,
+      40
+     ]
+    }
+   ]
+  },
+  "glute_bridge": {
+   "duration": 3.0,
+   "ground": "lowest",
+   "frames": [
+    {
+     "t": 0,
+     "label": "Espalda apoyada, pies firmes",
+     "breath": "Inhalá",
+     "pitch": -90,
+     "trunk": 0,
+     "thigh": [
+      45,
+      6
+     ],
+     "shin": [
+      72,
+      180
+     ],
+     "foot": [
+      2,
+      0
+     ],
+     "arm": [
+      14,
+      90
+     ],
+     "fore": [
+      14,
+      90
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Cadera arriba, apretá glúteos",
+     "breath": "Exhalá al subir",
+     "pitch": -90,
+     "trunk": -24,
+     "thigh": [
+      12,
+      6
+     ],
+     "shin": [
+      79,
+      180
+     ],
+     "foot": [
+      2,
+      0
+     ],
+     "arm": [
+      14,
+      90
+     ],
+     "fore": [
+      14,
+      90
+     ]
+    }
+   ]
+  },
+  "push_up": {
+   "duration": 2.8,
+   "ground": "lowest",
+   "frames": [
+    {
+     "t": 0,
+     "label": "Plancha alta, cuerpo en línea",
+     "breath": "Inhalá al bajar",
+     "pitch": 63,
+     "thigh": [
+      0,
+      3
+     ],
+     "shin": [
+      0,
+      3
+     ],
+     "foot": [
+      63,
+      0
+     ],
+     "arm": [
+      63,
+      8
+     ],
+     "fore": [
+      63,
+      8
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Pecho cerca del piso, codos a 45°",
+     "breath": "Exhalá al empujar",
+     "pitch": 78,
+     "thigh": [
+      0,
+      3
+     ],
+     "shin": [
+      0,
+      3
+     ],
+     "foot": [
+      78,
+      0
+     ],
+     "arm": [
+      42,
+      160
+     ],
+     "fore": [
+      78,
+      10
+     ]
+    }
+   ]
+  },
+  "plank": {
+   "duration": 4.0,
+   "ground": "lowest",
+   "frames": [
+    {
+     "t": 0,
+     "label": "Antebrazos bajo los hombros",
+     "breath": "Respirá de forma continua",
+     "pitch": 79,
+     "thigh": [
+      0,
+      3
+     ],
+     "shin": [
+      0,
+      3
+     ],
+     "foot": [
+      79,
+      0
+     ],
+     "arm": [
+      79,
+      8
+     ],
+     "fore": [
+      168,
+      0
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Abdomen y glúteos activos",
+     "breath": "Exhalá lento",
+     "pitch": 80,
+     "thigh": [
+      0,
+      3
+     ],
+     "shin": [
+      0,
+      3
+     ],
+     "foot": [
+      80,
+      0
+     ],
+     "arm": [
+      80,
+      8
+     ],
+     "fore": [
+      169,
+      0
+     ]
+    }
+   ]
+  },
+  "bench_press": {
+   "duration": 3.0,
+   "ground": 0.52,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Brazos extendidos sobre el pecho",
+     "breath": "Inhalá al bajar",
+     "pitch": -90,
+     "thigh": [
+      20,
+      175
+     ],
+     "shin": [
+      90,
+      180
+     ],
+     "foot": [
+      0,
+      0
+     ],
+     "arm": [
+      90,
+      12
+     ],
+     "fore": [
+      90,
+      12
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Barra al pecho, codos a 45-60°",
+     "breath": "Exhalá al empujar",
+     "pitch": -90,
+     "thigh": [
+      20,
+      175
+     ],
+     "shin": [
+      90,
+      180
+     ],
+     "foot": [
+      0,
+      0
+     ],
+     "arm": [
+      63,
+      128
+     ],
+     "fore": [
+      90,
+      8
+     ]
+    }
+   ]
+  },
+  "chest_fly": {
+   "duration": 3.2,
+   "ground": 0.52,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Mancuernas juntas sobre el pecho",
+     "breath": "Inhalá al abrir",
+     "pitch": -90,
+     "thigh": [
+      20,
+      175
+     ],
+     "shin": [
+      90,
+      180
+     ],
+     "foot": [
+      0,
+      0
+     ],
+     "arm": [
+      90,
+      6
+     ],
+     "fore": [
+      90,
+      4
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Apertura con codos semiflexionados",
+     "breath": "Exhalá al cerrar",
+     "pitch": -90,
+     "thigh": [
+      20,
+      175
+     ],
+     "shin": [
+      90,
+      180
+     ],
+     "foot": [
+      0,
+      0
+     ],
+     "arm": [
+      90,
+      112
+     ],
+     "fore": [
+      92,
+      98
+     ]
+    }
+   ]
+  },
+  "row": {
+   "duration": 2.8,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Torso inclinado, brazos colgando",
+     "breath": "Inhalá",
+     "trunk": 68,
+     "thigh": [
+      22,
+      5
+     ],
+     "shin": [
+      6,
+      180
+     ],
+     "arm": [
+      0,
+      0
+     ],
+     "fore": [
+      0,
+      0
+     ],
+     "rootZ": -0.1
+    },
+    {
+     "t": 0.5,
+     "label": "Codos atrás, escápulas juntas",
+     "breath": "Exhalá al tirar",
+     "trunk": 68,
+     "thigh": [
+      22,
+      5
+     ],
+     "shin": [
+      6,
+      180
+     ],
+     "arm": [
+      72,
+      168
+     ],
+     "fore": [
+      2,
+      0
+     ],
+     "rootZ": -0.1
+    }
+   ]
+  },
+  "overhead_press": {
+   "duration": 2.8,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Mancuernas a la altura de los hombros",
+     "breath": "Inhalá",
+     "trunk": 0,
+     "thigh": [
+      0,
+      5
+     ],
+     "shin": [
+      0,
+      5
+     ],
+     "arm": [
+      92,
+      70
+     ],
+     "fore": [
+      178,
+      0
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Brazos extendidos arriba",
+     "breath": "Exhalá al empujar",
+     "trunk": 0,
+     "thigh": [
+      0,
+      5
+     ],
+     "shin": [
+      0,
+      5
+     ],
+     "arm": [
+      172,
+      80
+     ],
+     "fore": [
+      176,
+      70
+     ]
+    }
+   ]
+  },
+  "curl": {
+   "duration": 2.6,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Brazos extendidos, codos pegados",
+     "breath": "Inhalá",
+     "trunk": 0,
+     "thigh": [
+      0,
+      5
+     ],
+     "shin": [
+      0,
+      5
+     ],
+     "arm": [
+      4,
+      0
+     ],
+     "fore": [
+      6,
+      0
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Flexión completa sin mover el codo",
+     "breath": "Exhalá al subir",
+     "trunk": 0,
+     "thigh": [
+      0,
+      5
+     ],
+     "shin": [
+      0,
+      5
+     ],
+     "arm": [
+      8,
+      0
+     ],
+     "fore": [
+      148,
+      0
+     ]
+    }
+   ]
+  },
+  "triceps_overhead": {
+   "duration": 2.8,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Codos apuntando al techo",
+     "breath": "Inhalá al bajar",
+     "trunk": 0,
+     "thigh": [
+      0,
+      5
+     ],
+     "shin": [
+      0,
+      5
+     ],
+     "arm": [
+      168,
+      12
+     ],
+     "fore": [
+      176,
+      10
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Peso detrás de la cabeza",
+     "breath": "Exhalá al extender",
+     "trunk": 0,
+     "thigh": [
+      0,
+      5
+     ],
+     "shin": [
+      0,
+      5
+     ],
+     "arm": [
+      165,
+      12
+     ],
+     "fore": [
+      30,
+      185
+     ]
+    }
+   ]
+  },
+  "lateral_raise": {
+   "duration": 2.8,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Brazos al costado",
+     "breath": "Inhalá",
+     "trunk": 0,
+     "thigh": [
+      0,
+      5
+     ],
+     "shin": [
+      0,
+      5
+     ],
+     "arm": [
+      8,
+      90
+     ],
+     "fore": [
+      12,
+      88
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Hasta la altura de los hombros",
+     "breath": "Exhalá al subir",
+     "trunk": 0,
+     "thigh": [
+      0,
+      5
+     ],
+     "shin": [
+      0,
+      5
+     ],
+     "arm": [
+      86,
+      88
+     ],
+     "fore": [
+      90,
+      84
+     ]
+    }
+   ]
+  },
+  "pull_up": {
+   "duration": 3.2,
+   "ground": {
+    "hands": 2.2
+   },
+   "frames": [
+    {
+     "t": 0,
+     "label": "Colgada activa",
+     "breath": "Inhalá",
+     "trunk": 0,
+     "thigh": [
+      8,
+      0
+     ],
+     "shin": [
+      28,
+      180
+     ],
+     "foot": [
+      60,
+      0
+     ],
+     "arm": [
+      172,
+      35
+     ],
+     "fore": [
+      176,
+      30
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Mentón sobre la barra",
+     "breath": "Exhalá al subir",
+     "trunk": -6,
+     "thigh": [
+      10,
+      0
+     ],
+     "shin": [
+      32,
+      180
+     ],
+     "foot": [
+      60,
+      0
+     ],
+     "arm": [
+      40,
+      100
+     ],
+     "fore": [
+      172,
+      40
+     ]
+    }
+   ]
+  },
+  "crunch": {
+   "duration": 2.6,
+   "ground": "lowest",
+   "frames": [
+    {
+     "t": 0,
+     "label": "Espalda apoyada, rodillas flexionadas",
+     "breath": "Inhalá",
+     "pitch": -90,
+     "trunk": 0,
+     "thigh": [
+      45,
+      6
+     ],
+     "shin": [
+      72,
+      180
+     ],
+     "foot": [
+      2,
+      0
+     ],
+     "arm": [
+      28,
+      4
+     ],
+     "fore": [
+      32,
+      4
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Elevá los omóplatos",
+     "breath": "Exhalá al subir",
+     "pitch": -90,
+     "trunk": 32,
+     "thigh": [
+      45,
+      6
+     ],
+     "shin": [
+      72,
+      180
+     ],
+     "foot": [
+      2,
+      0
+     ],
+     "arm": [
+      50,
+      4
+     ],
+     "fore": [
+      54,
+      4
+     ]
+    }
+   ]
+  },
+  "dead_bug": {
+   "duration": 4.0,
+   "ground": "lowest",
+   "frames": [
+    {
+     "t": 0,
+     "label": "Posición de mesa",
+     "breath": "Inhalá",
+     "pitch": -90,
+     "thigh": [
+      90,
+      6
+     ],
+     "shin": [
+      0,
+      6
+     ],
+     "foot": [
+      90,
+      180
+     ],
+     "arm": [
+      90,
+      8
+     ],
+     "fore": [
+      90,
+      8
+     ]
+    },
+    {
+     "t": 0.25,
+     "label": "Brazo y pierna opuestos se extienden",
+     "breath": "Exhalá lento",
+     "pitch": -90,
+     "thighL": [
+      14,
+      4
+     ],
+     "shinL": [
+      12,
+      4
+     ],
+     "thighR": [
+      90,
+      6
+     ],
+     "shinR": [
+      0,
+      6
+     ],
+     "foot": [
+      90,
+      180
+     ],
+     "armR": [
+      172,
+      10
+     ],
+     "foreR": [
+      174,
+      10
+     ],
+     "armL": [
+      90,
+      8
+     ],
+     "foreL": [
+      90,
+      8
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Volvé al centro",
+     "breath": "Inhalá",
+     "pitch": -90,
+     "thigh": [
+      90,
+      6
+     ],
+     "shin": [
+      0,
+      6
+     ],
+     "foot": [
+      90,
+      180
+     ],
+     "arm": [
+      90,
+      8
+     ],
+     "fore": [
+      90,
+      8
+     ]
+    },
+    {
+     "t": 0.75,
+     "label": "Cambiá de lado",
+     "breath": "Exhalá lento",
+     "pitch": -90,
+     "thighR": [
+      14,
+      4
+     ],
+     "shinR": [
+      12,
+      4
+     ],
+     "thighL": [
+      90,
+      6
+     ],
+     "shinL": [
+      0,
+      6
+     ],
+     "foot": [
+      90,
+      180
+     ],
+     "armL": [
+      172,
+      10
+     ],
+     "foreL": [
+      174,
+      10
+     ],
+     "armR": [
+      90,
+      8
+     ],
+     "foreR": [
+      90,
+      8
+     ]
+    }
+   ]
+  },
+  "mountain_climber": {
+   "duration": 1.2,
+   "ground": "lowest",
+   "frames": [
+    {
+     "t": 0,
+     "label": "Rodilla izquierda al pecho",
+     "breath": "Respirá rítmico",
+     "pitch": 63,
+     "thighL": [
+      78,
+      4
+     ],
+     "shinL": [
+      70,
+      180
+     ],
+     "thighR": [
+      0,
+      3
+     ],
+     "shinR": [
+      0,
+      3
+     ],
+     "foot": [
+      63,
+      0
+     ],
+     "arm": [
+      63,
+      8
+     ],
+     "fore": [
+      63,
+      8
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Cambio rápido de pierna",
+     "breath": "Respirá rítmico",
+     "pitch": 63,
+     "thighR": [
+      78,
+      4
+     ],
+     "shinR": [
+      70,
+      180
+     ],
+     "thighL": [
+      0,
+      3
+     ],
+     "shinL": [
+      0,
+      3
+     ],
+     "foot": [
+      63,
+      0
+     ],
+     "arm": [
+      63,
+      8
+     ],
+     "fore": [
+      63,
+      8
+     ]
+    }
+   ]
+  },
+  "jumping_jack": {
+   "duration": 1.2,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Pies juntos",
+     "breath": "Respirá rítmico",
+     "thigh": [
+      0,
+      4
+     ],
+     "shin": [
+      0,
+      4
+     ],
+     "arm": [
+      8,
+      90
+     ],
+     "fore": [
+      10,
+      90
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Apertura de brazos y piernas",
+     "breath": "Respirá rítmico",
+     "thigh": [
+      14,
+      90
+     ],
+     "shin": [
+      14,
+      90
+     ],
+     "arm": [
+      165,
+      88
+     ],
+     "fore": [
+      172,
+      84
+     ]
+    }
+   ]
+  },
+  "high_knees": {
+   "duration": 1.0,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Rodilla izquierda arriba",
+     "breath": "Respirá rítmico",
+     "trunk": 4,
+     "thighL": [
+      85,
+      2
+     ],
+     "shinL": [
+      10,
+      180
+     ],
+     "thighR": [
+      0,
+      3
+     ],
+     "shinR": [
+      0,
+      3
+     ],
+     "armL": [
+      40,
+      175
+     ],
+     "foreL": [
+      100,
+      10
+     ],
+     "armR": [
+      40,
+      5
+     ],
+     "foreR": [
+      120,
+      5
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Rodilla derecha arriba",
+     "breath": "Respirá rítmico",
+     "trunk": 4,
+     "thighR": [
+      85,
+      2
+     ],
+     "shinR": [
+      10,
+      180
+     ],
+     "thighL": [
+      0,
+      3
+     ],
+     "shinL": [
+      0,
+      3
+     ],
+     "armR": [
+      40,
+      175
+     ],
+     "foreR": [
+      100,
+      10
+     ],
+     "armL": [
+      40,
+      5
+     ],
+     "foreL": [
+      120,
+      5
+     ]
+    }
+   ]
+  },
+  "calf_raise": {
+   "duration": 2.4,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Talones apoyados",
+     "breath": "Inhalá",
+     "thigh": [
+      0,
+      4
+     ],
+     "shin": [
+      0,
+      4
+     ],
+     "foot": [
+      90,
+      0
+     ],
+     "arm": [
+      5,
+      60
+     ],
+     "fore": [
+      8,
+      40
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Subí en puntas de pie",
+     "breath": "Exhalá",
+     "thigh": [
+      0,
+      4
+     ],
+     "shin": [
+      0,
+      4
+     ],
+     "foot": [
+      38,
+      0
+     ],
+     "arm": [
+      5,
+      60
+     ],
+     "fore": [
+      8,
+      40
+     ]
+    }
+   ]
+  },
+  "kb_swing": {
+   "duration": 1.8,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Bisagra de cadera, pesa entre las piernas",
+     "breath": "Inhalá",
+     "trunk": 62,
+     "thigh": [
+      24,
+      10
+     ],
+     "shin": [
+      8,
+      180
+     ],
+     "arm": [
+      22,
+      178
+     ],
+     "fore": [
+      26,
+      178
+     ],
+     "rootZ": -0.1
+    },
+    {
+     "t": 0.5,
+     "label": "Extensión explosiva de cadera",
+     "breath": "Exhalá fuerte",
+     "trunk": -4,
+     "thigh": [
+      0,
+      8
+     ],
+     "shin": [
+      0,
+      8
+     ],
+     "arm": [
+      92,
+      4
+     ],
+     "fore": [
+      92,
+      4
+     ]
+    }
+   ]
+  },
+  "squat_goblet": {
+   "duration": 3.2,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Pesa al pecho",
+     "breath": "Inhalá y activá el abdomen",
+     "trunk": 0,
+     "thigh": [
+      0,
+      8
+     ],
+     "shin": [
+      0,
+      8
+     ],
+     "arm": [
+      28,
+      5
+     ],
+     "fore": [
+      135,
+      -55
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Bajada controlada",
+     "breath": "Mantené el aire abajo",
+     "trunk": 38,
+     "thigh": [
+      92,
+      20
+     ],
+     "shin": [
+      36,
+      178
+     ],
+     "arm": [
+      28,
+      5
+     ],
+     "fore": [
+      135,
+      -55
+     ]
+    }
+   ]
+  },
+  "squat_sumo": {
+   "duration": 3.2,
+   "frames": [
+    {
+     "t": 0,
+     "label": "Pesa al pecho",
+     "breath": "Inhalá y activá el abdomen",
+     "trunk": 0,
+     "thigh": [
+      8,
+      28
+     ],
+     "shin": [
+      4,
+      30
+     ],
+     "arm": [
+      28,
+      5
+     ],
+     "fore": [
+      135,
+      -55
+     ],
+     "foot": [
+      90,
+      30
+     ]
+    },
+    {
+     "t": 0.5,
+     "label": "Bajada controlada",
+     "breath": "Mantené el aire abajo",
+     "trunk": 18,
+     "thigh": [
+      80,
+      48
+     ],
+     "shin": [
+      22,
+      40
+     ],
+     "arm": [
+      28,
+      5
+     ],
+     "fore": [
+      135,
+      -55
+     ],
+     "foot": [
+      90,
+      30
+     ]
+    }
+   ]
+  }
+ }
+}

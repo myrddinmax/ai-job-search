@@ -1,0 +1,12 @@
+server/node_modules/
+server/data/
+server/.env
+*.jks
+*.keystore
+keystore.properties
+# Entregables que el .gitignore del repositorio raíz excluiría
+!docs/capturas/**/*.png
+!design/**/*.png
+!server/public/**/*.png
+!android/app/src/main/res/**/*.png
+!server/.env.example

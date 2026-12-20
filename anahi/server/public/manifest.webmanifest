@@ -1,0 +1,1 @@
+{ "name": "Anahí – Fuerza que florece", "short_name": "Anahí", "start_url": "/", "display": "standalone", "background_color": "#FBF7F2", "theme_color": "#A4594A", "lang": "es", "icons": [{ "src": "/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }] }

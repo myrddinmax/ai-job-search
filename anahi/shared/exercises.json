@@ -1,0 +1,1460 @@
+{
+ "_doc": "Biblioteca de ejercicios de Anahí. equipment: cada elemento es requerido; 'a|b' significa a o b. Lista vacía = peso corporal.",
+ "version": 1,
+ "exercises": [
+  {
+   "id": "sentadilla",
+   "name": "Sentadilla con peso corporal",
+   "group": "piernas",
+   "muscles": [
+    "cuádriceps",
+    "glúteos",
+    "aductores"
+   ],
+   "equipment": [],
+   "motion": "squat",
+   "props": [],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 15,
+    "rest": 60
+   },
+   "cues": [
+    "Pies al ancho de hombros, puntas levemente hacia afuera",
+    "Rodillas en la dirección de las puntas de los pies",
+    "Pecho arriba y espalda neutra",
+    "Bajá hasta donde mantengas la técnica"
+   ],
+   "breathing": "Inhalá en la fase de bajada y exhalá en el esfuerzo.",
+   "errors": [
+    "Rodillas que se van hacia adentro",
+    "Levantar los talones",
+    "Redondear la zona lumbar"
+   ],
+   "alternatives": [
+    "sentadilla_goblet",
+    "zancada"
+   ]
+  },
+  {
+   "id": "sentadilla_goblet",
+   "name": "Sentadilla goblet",
+   "group": "piernas",
+   "muscles": [
+    "cuádriceps",
+    "glúteos",
+    "core"
+   ],
+   "equipment": [
+    "mancuernas|kettlebell"
+   ],
+   "motion": "squat_goblet",
+   "props": [
+    "goblet"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 12,
+    "rest": 75
+   },
+   "cues": [
+    "Sostené la pesa pegada al pecho",
+    "Codos por dentro de las rodillas al bajar",
+    "Peso repartido en todo el pie"
+   ],
+   "breathing": "Inhalá en la fase de bajada y exhalá en el esfuerzo.",
+   "errors": [
+    "Separar la pesa del pecho",
+    "Inclinar demasiado el torso",
+    "Rebotar abajo"
+   ],
+   "alternatives": [
+    "sentadilla",
+    "sentadilla_barra"
+   ]
+  },
+  {
+   "id": "sentadilla_barra",
+   "name": "Sentadilla trasera con barra",
+   "group": "piernas",
+   "muscles": [
+    "cuádriceps",
+    "glúteos",
+    "espalda baja"
+   ],
+   "equipment": [
+    "barra"
+   ],
+   "motion": "squat_barbell",
+   "props": [
+    "barra"
+   ],
+   "level": 3,
+   "kind": "reps",
+   "defaults": {
+    "sets": 4,
+    "reps": 8,
+    "rest": 120
+   },
+   "cues": [
+    "Barra sobre los trapecios, no sobre el cuello",
+    "Bloqueá el tronco antes de bajar",
+    "Empujá el piso con todo el pie"
+   ],
+   "breathing": "Inhalá profundo y retené el aire (bracing) durante la bajada; exhalá al terminar la subida.",
+   "errors": [
+    "Bajar sin control",
+    "Perder la curvatura lumbar abajo",
+    "Rodillas hacia adentro al subir"
+   ],
+   "alternatives": [
+    "sentadilla_goblet",
+    "prensa"
+   ]
+  },
+  {
+   "id": "sentadilla_sumo",
+   "name": "Sentadilla sumo con mancuerna",
+   "group": "piernas",
+   "muscles": [
+    "aductores",
+    "glúteos",
+    "cuádriceps"
+   ],
+   "equipment": [
+    "mancuernas|kettlebell"
+   ],
+   "motion": "squat_sumo",
+   "props": [
+    "goblet"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 12,
+    "rest": 75
+   },
+   "cues": [
+    "Apertura amplia de pies, puntas hacia afuera",
+    "Tronco erguido",
+    "Rodillas siguiendo las puntas"
+   ],
+   "breathing": "Inhalá en la fase de bajada y exhalá en el esfuerzo.",
+   "errors": [
+    "Rodillas colapsando hacia adentro",
+    "Inclinar el torso hacia adelante"
+   ],
+   "alternatives": [
+    "sentadilla_goblet"
+   ]
+  },
+  {
+   "id": "prensa",
+   "name": "Prensa de piernas",
+   "group": "piernas",
+   "muscles": [
+    "cuádriceps",
+    "glúteos"
+   ],
+   "equipment": [
+    "maquina"
+   ],
+   "motion": "squat",
+   "props": [],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 12,
+    "rest": 90
+   },
+   "cues": [
+    "Espalda completamente apoyada",
+    "Pies al ancho de cadera en el centro de la plataforma",
+    "No bloquees las rodillas arriba"
+   ],
+   "breathing": "Inhalá en la fase de bajada y exhalá en el esfuerzo.",
+   "errors": [
+    "Despegar la cadera del respaldo",
+    "Bloquear las rodillas"
+   ],
+   "alternatives": [
+    "sentadilla_goblet",
+    "sentadilla"
+   ]
+  },
+  {
+   "id": "peso_muerto_rumano",
+   "name": "Peso muerto rumano con mancuernas",
+   "group": "gluteos",
+   "muscles": [
+    "isquiotibiales",
+    "glúteos",
+    "espalda baja"
+   ],
+   "equipment": [
+    "mancuernas"
+   ],
+   "motion": "hinge",
+   "props": [
+    "mancuernas"
+   ],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 90
+   },
+   "cues": [
+    "Llevá la cadera hacia atrás como para cerrar una puerta",
+    "Pesas pegadas a las piernas",
+    "Rodillas apenas flexionadas",
+    "Espalda neutra todo el recorrido"
+   ],
+   "breathing": "Inhalá al bajar, exhalá al extender la cadera.",
+   "errors": [
+    "Redondear la espalda",
+    "Convertirlo en sentadilla",
+    "Alejar las pesas del cuerpo"
+   ],
+   "alternatives": [
+    "peso_muerto_barra",
+    "puente_gluteos"
+   ]
+  },
+  {
+   "id": "peso_muerto_barra",
+   "name": "Peso muerto rumano con barra",
+   "group": "gluteos",
+   "muscles": [
+    "isquiotibiales",
+    "glúteos",
+    "espalda baja"
+   ],
+   "equipment": [
+    "barra"
+   ],
+   "motion": "hinge",
+   "props": [
+    "barra"
+   ],
+   "level": 3,
+   "kind": "reps",
+   "defaults": {
+    "sets": 4,
+    "reps": 8,
+    "rest": 120
+   },
+   "cues": [
+    "Barra rozando los muslos",
+    "Escápulas activas y pecho abierto",
+    "Bajá hasta sentir estiramiento en isquiotibiales"
+   ],
+   "breathing": "Inhalá y bloqueá antes de bajar; exhalá al terminar la subida.",
+   "errors": [
+    "Hiperextender la espalda arriba",
+    "Barra lejos del cuerpo"
+   ],
+   "alternatives": [
+    "peso_muerto_rumano"
+   ]
+  },
+  {
+   "id": "zancada",
+   "name": "Zancada estática",
+   "group": "piernas",
+   "muscles": [
+    "cuádriceps",
+    "glúteos"
+   ],
+   "equipment": [],
+   "motion": "lunge",
+   "props": [],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 60
+   },
+   "cues": [
+    "Paso largo, torso erguido",
+    "Rodilla delantera alineada con el pie",
+    "Bajá la rodilla trasera cerca del piso"
+   ],
+   "breathing": "Inhalá en la fase de bajada y exhalá en el esfuerzo.",
+   "errors": [
+    "Paso demasiado corto",
+    "Rodilla delantera hacia adentro"
+   ],
+   "alternatives": [
+    "sentadilla",
+    "zancada_mancuernas"
+   ]
+  },
+  {
+   "id": "zancada_mancuernas",
+   "name": "Zancada con mancuernas",
+   "group": "piernas",
+   "muscles": [
+    "cuádriceps",
+    "glúteos"
+   ],
+   "equipment": [
+    "mancuernas"
+   ],
+   "motion": "lunge",
+   "props": [
+    "mancuernas"
+   ],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 75
+   },
+   "cues": [
+    "Mancuernas a los costados",
+    "Peso en el talón delantero",
+    "Torso vertical"
+   ],
+   "breathing": "Inhalá en la fase de bajada y exhalá en el esfuerzo.",
+   "errors": [
+    "Inclinar el torso",
+    "Perder el equilibrio por base estrecha"
+   ],
+   "alternatives": [
+    "zancada"
+   ]
+  },
+  {
+   "id": "bulgara",
+   "name": "Sentadilla búlgara",
+   "group": "piernas",
+   "muscles": [
+    "cuádriceps",
+    "glúteos"
+   ],
+   "equipment": [
+    "banco"
+   ],
+   "motion": "lunge",
+   "props": [],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 90
+   },
+   "cues": [
+    "Empeine trasero sobre el banco",
+    "Bajá en vertical",
+    "Pie delantero lo suficientemente adelante"
+   ],
+   "breathing": "Inhalá en la fase de bajada y exhalá en el esfuerzo.",
+   "errors": [
+    "Pie delantero demasiado cerca del banco",
+    "Empujar con la pierna de atrás"
+   ],
+   "alternatives": [
+    "zancada"
+   ]
+  },
+  {
+   "id": "puente_gluteos",
+   "name": "Puente de glúteos",
+   "group": "gluteos",
+   "muscles": [
+    "glúteos",
+    "isquiotibiales"
+   ],
+   "equipment": [],
+   "motion": "glute_bridge",
+   "props": [
+    "colchoneta"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 15,
+    "rest": 45
+   },
+   "cues": [
+    "Talones cerca de la cadera",
+    "Apretá glúteos arriba 1-2 segundos",
+    "Costillas abajo, sin arquear la zona lumbar"
+   ],
+   "breathing": "Exhalá al subir la cadera, inhalá al bajar.",
+   "errors": [
+    "Arquear la espalda en vez de extender la cadera",
+    "Empujar con las puntas"
+   ],
+   "alternatives": [
+    "hip_thrust"
+   ]
+  },
+  {
+   "id": "hip_thrust",
+   "name": "Hip thrust con barra",
+   "group": "gluteos",
+   "muscles": [
+    "glúteos",
+    "isquiotibiales"
+   ],
+   "equipment": [
+    "barra",
+    "banco"
+   ],
+   "motion": "glute_bridge",
+   "props": [
+    "barra"
+   ],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 4,
+    "reps": 10,
+    "rest": 90
+   },
+   "cues": [
+    "Escápulas apoyadas en el borde del banco",
+    "Mentón hacia el pecho",
+    "Tibias verticales arriba"
+   ],
+   "breathing": "Exhalá al subir, inhalá al bajar.",
+   "errors": [
+    "Hiperextender la zona lumbar",
+    "Pies demasiado lejos"
+   ],
+   "alternatives": [
+    "puente_gluteos"
+   ]
+  },
+  {
+   "id": "talones",
+   "name": "Elevación de talones",
+   "group": "piernas",
+   "muscles": [
+    "gemelos",
+    "sóleo"
+   ],
+   "equipment": [],
+   "motion": "calf_raise",
+   "props": [],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 20,
+    "rest": 45
+   },
+   "cues": [
+    "Subí lo más alto posible",
+    "Pausa arriba",
+    "Bajá lento"
+   ],
+   "breathing": "Exhalá al subir, inhalá al bajar.",
+   "errors": [
+    "Rebotar",
+    "Recorrido corto"
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "swing_kettlebell",
+   "name": "Swing con kettlebell",
+   "group": "gluteos",
+   "muscles": [
+    "glúteos",
+    "isquiotibiales",
+    "core"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "motion": "kb_swing",
+   "props": [
+    "kettlebell"
+   ],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 4,
+    "reps": 15,
+    "rest": 75
+   },
+   "cues": [
+    "El movimiento nace de la cadera, no de los brazos",
+    "Pesa entre los muslos al bajar",
+    "Glúteos apretados arriba"
+   ],
+   "breathing": "Exhalá fuerte en cada extensión de cadera.",
+   "errors": [
+    "Sentadilla en vez de bisagra",
+    "Levantar la pesa con los hombros",
+    "Arquear la espalda arriba"
+   ],
+   "alternatives": [
+    "peso_muerto_rumano"
+   ]
+  },
+  {
+   "id": "flexiones",
+   "name": "Flexiones de brazos",
+   "group": "pecho",
+   "muscles": [
+    "pectoral",
+    "tríceps",
+    "deltoide anterior",
+    "core"
+   ],
+   "equipment": [],
+   "motion": "push_up",
+   "props": [
+    "colchoneta"
+   ],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 60
+   },
+   "cues": [
+    "Manos un poco más anchas que los hombros",
+    "Cuerpo en una línea de cabeza a talones",
+    "Codos a unos 45° del cuerpo"
+   ],
+   "breathing": "Inhalá en la fase de bajada y exhalá en el esfuerzo.",
+   "errors": [
+    "Cadera caída",
+    "Codos abiertos a 90°",
+    "Recorrido incompleto"
+   ],
+   "alternatives": [
+    "flexiones_rodillas",
+    "press_banca_mancuernas"
+   ]
+  },
+  {
+   "id": "flexiones_rodillas",
+   "name": "Flexiones con rodillas apoyadas",
+   "group": "pecho",
+   "muscles": [
+    "pectoral",
+    "tríceps"
+   ],
+   "equipment": [],
+   "motion": "push_up",
+   "props": [
+    "colchoneta"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 12,
+    "rest": 60
+   },
+   "cues": [
+    "Rodillas apoyadas, cadera alineada",
+    "Pecho hacia el piso entre las manos"
+   ],
+   "breathing": "Inhalá en la fase de bajada y exhalá en el esfuerzo.",
+   "errors": [
+    "Cadera atrás",
+    "Cabeza adelantada"
+   ],
+   "alternatives": [
+    "flexiones"
+   ]
+  },
+  {
+   "id": "press_banca",
+   "name": "Press de banca con barra",
+   "group": "pecho",
+   "muscles": [
+    "pectoral",
+    "tríceps",
+    "deltoide anterior"
+   ],
+   "equipment": [
+    "barra",
+    "banco"
+   ],
+   "motion": "bench_press",
+   "props": [
+    "banco",
+    "barra"
+   ],
+   "level": 3,
+   "kind": "reps",
+   "defaults": {
+    "sets": 4,
+    "reps": 8,
+    "rest": 120
+   },
+   "cues": [
+    "Escápulas juntas y hacia abajo",
+    "Pies firmes en el piso",
+    "Barra a la altura del esternón"
+   ],
+   "breathing": "Inhalá al bajar la barra, exhalá al empujar.",
+   "errors": [
+    "Rebotar la barra en el pecho",
+    "Despegar la cadera",
+    "Codos a 90°"
+   ],
+   "alternatives": [
+    "press_banca_mancuernas",
+    "flexiones"
+   ]
+  },
+  {
+   "id": "press_banca_mancuernas",
+   "name": "Press de banca con mancuernas",
+   "group": "pecho",
+   "muscles": [
+    "pectoral",
+    "tríceps"
+   ],
+   "equipment": [
+    "mancuernas",
+    "banco"
+   ],
+   "motion": "bench_press",
+   "props": [
+    "banco",
+    "mancuernas"
+   ],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 90
+   },
+   "cues": [
+    "Mancuernas alineadas con el pecho",
+    "Bajá hasta estirar el pectoral",
+    "Muñecas firmes"
+   ],
+   "breathing": "Inhalá al bajar, exhalá al empujar.",
+   "errors": [
+    "Chocar las mancuernas arriba",
+    "Perder el control abajo"
+   ],
+   "alternatives": [
+    "press_banca",
+    "flexiones"
+   ]
+  },
+  {
+   "id": "aperturas",
+   "name": "Aperturas con mancuernas",
+   "group": "pecho",
+   "muscles": [
+    "pectoral"
+   ],
+   "equipment": [
+    "mancuernas",
+    "banco"
+   ],
+   "motion": "chest_fly",
+   "props": [
+    "banco",
+    "mancuernas"
+   ],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 12,
+    "rest": 75
+   },
+   "cues": [
+    "Codos levemente flexionados y fijos",
+    "Abrí hasta sentir estiramiento",
+    "Cerrá como abrazando un árbol"
+   ],
+   "breathing": "Inhalá al abrir, exhalá al cerrar.",
+   "errors": [
+    "Flexionar demasiado los codos",
+    "Bajar más allá de los hombros"
+   ],
+   "alternatives": [
+    "press_banca_mancuernas"
+   ]
+  },
+  {
+   "id": "press_maquina_pecho",
+   "name": "Press de pecho en máquina",
+   "group": "pecho",
+   "muscles": [
+    "pectoral",
+    "tríceps"
+   ],
+   "equipment": [
+    "maquina"
+   ],
+   "motion": "bench_press",
+   "props": [],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 12,
+    "rest": 75
+   },
+   "cues": [
+    "Asiento a la altura del pecho",
+    "Espalda apoyada"
+   ],
+   "breathing": "Inhalá en la fase de bajada y exhalá en el esfuerzo.",
+   "errors": [
+    "Hombros hacia adelante"
+   ],
+   "alternatives": [
+    "press_banca_mancuernas"
+   ]
+  },
+  {
+   "id": "remo_mancuerna",
+   "name": "Remo con mancuernas",
+   "group": "espalda",
+   "muscles": [
+    "dorsal",
+    "romboides",
+    "bíceps"
+   ],
+   "equipment": [
+    "mancuernas"
+   ],
+   "motion": "row",
+   "props": [
+    "mancuernas"
+   ],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 75
+   },
+   "cues": [
+    "Torso inclinado, espalda neutra",
+    "Llevá los codos hacia la cadera",
+    "Juntá las escápulas arriba"
+   ],
+   "breathing": "Exhalá al tirar, inhalá al bajar.",
+   "errors": [
+    "Tirar con los brazos sin mover escápulas",
+    "Redondear la espalda",
+    "Usar impulso"
+   ],
+   "alternatives": [
+    "remo_barra",
+    "remo_banda"
+   ]
+  },
+  {
+   "id": "remo_barra",
+   "name": "Remo con barra",
+   "group": "espalda",
+   "muscles": [
+    "dorsal",
+    "romboides",
+    "trapecio"
+   ],
+   "equipment": [
+    "barra"
+   ],
+   "motion": "row",
+   "props": [
+    "barra"
+   ],
+   "level": 3,
+   "kind": "reps",
+   "defaults": {
+    "sets": 4,
+    "reps": 8,
+    "rest": 90
+   },
+   "cues": [
+    "Agarre al ancho de hombros",
+    "Barra hacia el ombligo",
+    "Torso estable"
+   ],
+   "breathing": "Exhalá al tirar, inhalá al bajar.",
+   "errors": [
+    "Levantar el torso en cada repetición",
+    "Encoger los hombros"
+   ],
+   "alternatives": [
+    "remo_mancuerna"
+   ]
+  },
+  {
+   "id": "remo_banda",
+   "name": "Remo con banda elástica",
+   "group": "espalda",
+   "muscles": [
+    "dorsal",
+    "romboides"
+   ],
+   "equipment": [
+    "banda"
+   ],
+   "motion": "row",
+   "props": [
+    "banda"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 15,
+    "rest": 60
+   },
+   "cues": [
+    "Banda bajo los pies",
+    "Codos pegados al cuerpo",
+    "Pausa con escápulas juntas"
+   ],
+   "breathing": "Exhalá al tirar.",
+   "errors": [
+    "Perder tensión de la banda"
+   ],
+   "alternatives": [
+    "remo_mancuerna"
+   ]
+  },
+  {
+   "id": "dominadas",
+   "name": "Dominadas",
+   "group": "espalda",
+   "muscles": [
+    "dorsal",
+    "bíceps",
+    "core"
+   ],
+   "equipment": [
+    "barra_dominadas"
+   ],
+   "motion": "pull_up",
+   "props": [
+    "barra_dominadas"
+   ],
+   "level": 3,
+   "kind": "reps",
+   "defaults": {
+    "sets": 4,
+    "reps": 6,
+    "rest": 120
+   },
+   "cues": [
+    "Agarre algo más ancho que los hombros",
+    "Iniciá bajando las escápulas",
+    "Mentón por encima de la barra"
+   ],
+   "breathing": "Exhalá al subir, inhalá al bajar.",
+   "errors": [
+    "Balancearse",
+    "Recorrido incompleto"
+   ],
+   "alternatives": [
+    "jalon_polea",
+    "remo_mancuerna"
+   ]
+  },
+  {
+   "id": "jalon_polea",
+   "name": "Jalón al pecho en polea",
+   "group": "espalda",
+   "muscles": [
+    "dorsal",
+    "bíceps"
+   ],
+   "equipment": [
+    "polea"
+   ],
+   "motion": "pull_up",
+   "props": [],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 12,
+    "rest": 75
+   },
+   "cues": [
+    "Pecho arriba",
+    "Barra hacia la parte alta del pecho",
+    "Controlá la subida"
+   ],
+   "breathing": "Exhalá al tirar.",
+   "errors": [
+    "Tirar detrás de la nuca",
+    "Inclinarse demasiado atrás"
+   ],
+   "alternatives": [
+    "dominadas",
+    "remo_banda"
+   ]
+  },
+  {
+   "id": "press_hombros",
+   "name": "Press de hombros con mancuernas",
+   "group": "hombros",
+   "muscles": [
+    "deltoides",
+    "tríceps"
+   ],
+   "equipment": [
+    "mancuernas"
+   ],
+   "motion": "overhead_press",
+   "props": [
+    "mancuernas"
+   ],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 90
+   },
+   "cues": [
+    "Abdomen y glúteos activos",
+    "Empujá en línea vertical",
+    "No arquees la zona lumbar"
+   ],
+   "breathing": "Exhalá al empujar, inhalá al bajar.",
+   "errors": [
+    "Arquear la espalda",
+    "Bajar demasiado rápido"
+   ],
+   "alternatives": [
+    "press_militar",
+    "elevaciones_laterales"
+   ]
+  },
+  {
+   "id": "press_militar",
+   "name": "Press militar con barra",
+   "group": "hombros",
+   "muscles": [
+    "deltoides",
+    "tríceps",
+    "core"
+   ],
+   "equipment": [
+    "barra"
+   ],
+   "motion": "overhead_press",
+   "props": [
+    "barra"
+   ],
+   "level": 3,
+   "kind": "reps",
+   "defaults": {
+    "sets": 4,
+    "reps": 8,
+    "rest": 120
+   },
+   "cues": [
+    "Barra cerca de la cara al subir",
+    "Cabeza 'pasa por la ventana' arriba",
+    "Glúteos apretados"
+   ],
+   "breathing": "Inhalá y bloqueá abajo; exhalá arriba.",
+   "errors": [
+    "Empujar la barra hacia adelante",
+    "Hiperextender la espalda"
+   ],
+   "alternatives": [
+    "press_hombros"
+   ]
+  },
+  {
+   "id": "elevaciones_laterales",
+   "name": "Elevaciones laterales",
+   "group": "hombros",
+   "muscles": [
+    "deltoide medio"
+   ],
+   "equipment": [
+    "mancuernas"
+   ],
+   "motion": "lateral_raise",
+   "props": [
+    "mancuernas"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 15,
+    "rest": 60
+   },
+   "cues": [
+    "Codos levemente flexionados",
+    "Subí hasta la altura de los hombros",
+    "Pensá en llevar las pesas hacia afuera, no arriba"
+   ],
+   "breathing": "Exhalá al subir, inhalá al bajar.",
+   "errors": [
+    "Usar impulso",
+    "Encoger el cuello"
+   ],
+   "alternatives": [
+    "elevaciones_banda"
+   ]
+  },
+  {
+   "id": "elevaciones_banda",
+   "name": "Elevaciones laterales con banda",
+   "group": "hombros",
+   "muscles": [
+    "deltoide medio"
+   ],
+   "equipment": [
+    "banda"
+   ],
+   "motion": "lateral_raise",
+   "props": [
+    "banda"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 15,
+    "rest": 45
+   },
+   "cues": [
+    "Banda bajo los pies",
+    "Movimiento lento"
+   ],
+   "breathing": "Exhalá al subir.",
+   "errors": [
+    "Encoger los hombros"
+   ],
+   "alternatives": [
+    "elevaciones_laterales"
+   ]
+  },
+  {
+   "id": "curl_biceps",
+   "name": "Curl de bíceps con mancuernas",
+   "group": "brazos",
+   "muscles": [
+    "bíceps",
+    "braquial"
+   ],
+   "equipment": [
+    "mancuernas"
+   ],
+   "motion": "curl",
+   "props": [
+    "mancuernas"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 12,
+    "rest": 60
+   },
+   "cues": [
+    "Codos pegados al torso",
+    "Subí sin balancear el cuerpo",
+    "Bajá en 2-3 segundos"
+   ],
+   "breathing": "Exhalá al subir, inhalá al bajar.",
+   "errors": [
+    "Balancear el torso",
+    "Mover los codos hacia adelante"
+   ],
+   "alternatives": [
+    "curl_martillo",
+    "curl_banda"
+   ]
+  },
+  {
+   "id": "curl_martillo",
+   "name": "Curl martillo",
+   "group": "brazos",
+   "muscles": [
+    "braquiorradial",
+    "bíceps"
+   ],
+   "equipment": [
+    "mancuernas"
+   ],
+   "motion": "curl",
+   "props": [
+    "mancuernas"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 12,
+    "rest": 60
+   },
+   "cues": [
+    "Palmas enfrentadas",
+    "Muñecas neutras"
+   ],
+   "breathing": "Exhalá al subir.",
+   "errors": [
+    "Impulso con la espalda"
+   ],
+   "alternatives": [
+    "curl_biceps"
+   ]
+  },
+  {
+   "id": "curl_barra",
+   "name": "Curl de bíceps con barra",
+   "group": "brazos",
+   "muscles": [
+    "bíceps"
+   ],
+   "equipment": [
+    "barra"
+   ],
+   "motion": "curl",
+   "props": [
+    "barra"
+   ],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 75
+   },
+   "cues": [
+    "Agarre al ancho de hombros",
+    "Codos fijos"
+   ],
+   "breathing": "Exhalá al subir.",
+   "errors": [
+    "Arquear la espalda"
+   ],
+   "alternatives": [
+    "curl_biceps"
+   ]
+  },
+  {
+   "id": "curl_banda",
+   "name": "Curl con banda elástica",
+   "group": "brazos",
+   "muscles": [
+    "bíceps"
+   ],
+   "equipment": [
+    "banda"
+   ],
+   "motion": "curl",
+   "props": [
+    "banda"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 15,
+    "rest": 45
+   },
+   "cues": [
+    "Banda bajo los pies",
+    "Tensión constante"
+   ],
+   "breathing": "Exhalá al subir.",
+   "errors": [
+    "Soltar la tensión abajo"
+   ],
+   "alternatives": [
+    "curl_biceps"
+   ]
+  },
+  {
+   "id": "triceps_nuca",
+   "name": "Extensión de tríceps sobre la cabeza",
+   "group": "brazos",
+   "muscles": [
+    "tríceps"
+   ],
+   "equipment": [
+    "mancuernas"
+   ],
+   "motion": "triceps_overhead",
+   "props": [
+    "goblet"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 12,
+    "rest": 60
+   },
+   "cues": [
+    "Codos apuntando al techo y cerca de la cabeza",
+    "Sólo se mueve el antebrazo"
+   ],
+   "breathing": "Inhalá al bajar, exhalá al extender.",
+   "errors": [
+    "Abrir los codos",
+    "Arquear la espalda"
+   ],
+   "alternatives": [
+    "fondos_banco"
+   ]
+  },
+  {
+   "id": "fondos_banco",
+   "name": "Fondos en banco",
+   "group": "brazos",
+   "muscles": [
+    "tríceps",
+    "pectoral"
+   ],
+   "equipment": [
+    "banco"
+   ],
+   "motion": "triceps_overhead",
+   "props": [],
+   "level": 2,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 60
+   },
+   "cues": [
+    "Manos al borde del banco",
+    "Espalda cerca del banco",
+    "Codos hacia atrás"
+   ],
+   "breathing": "Inhalá al bajar, exhalá al subir.",
+   "errors": [
+    "Bajar demasiado y forzar el hombro"
+   ],
+   "alternatives": [
+    "triceps_nuca"
+   ]
+  },
+  {
+   "id": "plancha",
+   "name": "Plancha abdominal",
+   "group": "core",
+   "muscles": [
+    "recto abdominal",
+    "transverso",
+    "glúteos"
+   ],
+   "equipment": [],
+   "motion": "plank",
+   "props": [
+    "colchoneta"
+   ],
+   "level": 1,
+   "kind": "time",
+   "defaults": {
+    "sets": 3,
+    "reps": 30,
+    "rest": 45
+   },
+   "cues": [
+    "Codos bajo los hombros",
+    "Cuerpo en línea recta",
+    "Apretá glúteos y abdomen"
+   ],
+   "breathing": "Respirá de forma continua, sin contener el aire.",
+   "errors": [
+    "Cadera caída",
+    "Cadera demasiado alta",
+    "Contener la respiración"
+   ],
+   "alternatives": [
+    "dead_bug"
+   ]
+  },
+  {
+   "id": "crunch",
+   "name": "Crunch abdominal",
+   "group": "core",
+   "muscles": [
+    "recto abdominal"
+   ],
+   "equipment": [],
+   "motion": "crunch",
+   "props": [
+    "colchoneta"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 15,
+    "rest": 45
+   },
+   "cues": [
+    "Zona lumbar apoyada",
+    "Elevá sólo los omóplatos",
+    "Mirada al techo, sin tirar del cuello"
+   ],
+   "breathing": "Exhalá al subir, inhalá al bajar.",
+   "errors": [
+    "Tirar de la cabeza con las manos",
+    "Usar impulso"
+   ],
+   "alternatives": [
+    "dead_bug",
+    "plancha"
+   ]
+  },
+  {
+   "id": "dead_bug",
+   "name": "Dead bug",
+   "group": "core",
+   "muscles": [
+    "transverso",
+    "recto abdominal"
+   ],
+   "equipment": [],
+   "motion": "dead_bug",
+   "props": [
+    "colchoneta"
+   ],
+   "level": 1,
+   "kind": "reps",
+   "defaults": {
+    "sets": 3,
+    "reps": 10,
+    "rest": 45
+   },
+   "cues": [
+    "Zona lumbar pegada al piso",
+    "Movimiento lento y controlado",
+    "Brazo y pierna opuestos"
+   ],
+   "breathing": "Exhalá largo mientras extendés.",
+   "errors": [
+    "Arquear la espalda",
+    "Ir demasiado rápido"
+   ],
+   "alternatives": [
+    "plancha"
+   ]
+  },
+  {
+   "id": "escaladores",
+   "name": "Escaladores",
+   "group": "core",
+   "muscles": [
+    "core",
+    "hombros",
+    "cardio"
+   ],
+   "equipment": [],
+   "motion": "mountain_climber",
+   "props": [
+    "colchoneta"
+   ],
+   "level": 2,
+   "kind": "time",
+   "defaults": {
+    "sets": 3,
+    "reps": 30,
+    "rest": 45
+   },
+   "cues": [
+    "Hombros sobre las manos",
+    "Cadera estable",
+    "Ritmo constante"
+   ],
+   "breathing": "Respiración rítmica.",
+   "errors": [
+    "Cadera muy alta",
+    "Rebotar"
+   ],
+   "alternatives": [
+    "plancha"
+   ]
+  },
+  {
+   "id": "jumping_jacks",
+   "name": "Saltos de tijera (jumping jacks)",
+   "group": "cardio",
+   "muscles": [
+    "cuerpo completo",
+    "cardio"
+   ],
+   "equipment": [],
+   "motion": "jumping_jack",
+   "props": [],
+   "level": 1,
+   "kind": "time",
+   "defaults": {
+    "sets": 3,
+    "reps": 40,
+    "rest": 30
+   },
+   "cues": [
+    "Aterrizá suave en la parte delantera del pie",
+    "Brazos completos arriba"
+   ],
+   "breathing": "Respiración rítmica por nariz y boca.",
+   "errors": [
+    "Aterrizar con las piernas rígidas"
+   ],
+   "alternatives": [
+    "skipping"
+   ]
+  },
+  {
+   "id": "skipping",
+   "name": "Rodillas altas (skipping)",
+   "group": "cardio",
+   "muscles": [
+    "cuerpo completo",
+    "cardio"
+   ],
+   "equipment": [],
+   "motion": "high_knees",
+   "props": [],
+   "level": 1,
+   "kind": "time",
+   "defaults": {
+    "sets": 3,
+    "reps": 30,
+    "rest": 30
+   },
+   "cues": [
+    "Rodillas a la altura de la cadera",
+    "Brazos coordinados"
+   ],
+   "breathing": "Respiración rítmica.",
+   "errors": [
+    "Inclinar el torso atrás"
+   ],
+   "alternatives": [
+    "jumping_jacks"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1791 @@
+{
+ "_doc": "Base de alimentos de referencia de Anahí. Valores por 100 g (o 100 ml) APROXIMADOS, compilados de tablas de composición generales (USDA FoodData Central y tablas latinoamericanas) y, para platos típicos paraguayos, estimados a partir de recetas estándar; varían según la preparación. La app los marca siempre como 'estimación'.",
+ "version": 1,
+ "foods": [
+  {
+   "id": "pechuga_de_pollo_a_la_plancha",
+   "name": "Pechuga de pollo a la plancha",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 165.0,
+    "protein": 31.0,
+    "carbs": 0.0,
+    "fat": 3.6,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 filete",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "muslo_de_pollo_asado_sin_piel",
+   "name": "Muslo de pollo asado sin piel",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 209.0,
+    "protein": 26.0,
+    "carbs": 0.0,
+    "fat": 10.9,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 muslo",
+    "grams": 120.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "carne_vacuna_magra_nalga_cocida",
+   "name": "Carne vacuna magra (nalga) cocida",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 200.0,
+    "protein": 30.0,
+    "carbs": 0.0,
+    "fat": 8.5,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 bife",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "carne_molida_10_grasa_cocida",
+   "name": "Carne molida 10% grasa cocida",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 217.0,
+    "protein": 26.0,
+    "carbs": 0.0,
+    "fat": 12.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 120.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "asado_de_tira",
+   "name": "Asado de tira",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 300.0,
+    "protein": 24.0,
+    "carbs": 0.0,
+    "fat": 22.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 200.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "costilla_de_cerdo_asada",
+   "name": "Costilla de cerdo asada",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 290.0,
+    "protein": 25.0,
+    "carbs": 0.0,
+    "fat": 21.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "lomo_de_cerdo_cocido",
+   "name": "Lomo de cerdo cocido",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 143.0,
+    "protein": 26.0,
+    "carbs": 0.0,
+    "fat": 3.5,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "huevo_entero_cocido",
+   "name": "Huevo entero cocido",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 155.0,
+    "protein": 12.6,
+    "carbs": 1.1,
+    "fat": 10.6,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 50.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "clara_de_huevo",
+   "name": "Clara de huevo",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 52.0,
+    "protein": 10.9,
+    "carbs": 0.7,
+    "fat": 0.2,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 clara",
+    "grams": 33.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "atun_al_natural_en_lata",
+   "name": "Atún al natural en lata",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 116.0,
+    "protein": 26.0,
+    "carbs": 0.0,
+    "fat": 1.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 lata escurrida",
+    "grams": 120.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "sardinas_en_aceite_escurridas",
+   "name": "Sardinas en aceite escurridas",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 208.0,
+    "protein": 24.6,
+    "carbs": 0.0,
+    "fat": 11.5,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 lata",
+    "grams": 85.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "surubi_pescado_de_rio_cocido",
+   "name": "Surubí (pescado de río) cocido",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 130.0,
+    "protein": 22.0,
+    "carbs": 0.0,
+    "fat": 4.5,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 filete",
+    "grams": 150.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "merluza_cocida",
+   "name": "Merluza cocida",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 90.0,
+    "protein": 19.0,
+    "carbs": 0.0,
+    "fat": 1.3,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 filete",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "jamon_cocido",
+   "name": "Jamón cocido",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 145.0,
+    "protein": 18.0,
+    "carbs": 1.5,
+    "fat": 7.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "2 fetas",
+    "grams": 40.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "milanesa_de_carne_frita",
+   "name": "Milanesa de carne frita",
+   "category": "proteínas",
+   "per100": {
+    "kcal": 260.0,
+    "protein": 19.0,
+    "carbs": 13.0,
+    "fat": 15.0,
+    "fiber": 0.6
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 150.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "bife_koygua",
+   "name": "Bife koygua",
+   "category": "platos",
+   "per100": {
+    "kcal": 180.0,
+    "protein": 17.0,
+    "carbs": 5.0,
+    "fat": 10.0,
+    "fiber": 0.8
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 250.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "leche_entera",
+   "name": "Leche entera",
+   "category": "lácteos",
+   "per100": {
+    "kcal": 61.0,
+    "protein": 3.2,
+    "carbs": 4.8,
+    "fat": 3.3,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 vaso",
+    "grams": 250.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "leche_descremada",
+   "name": "Leche descremada",
+   "category": "lácteos",
+   "per100": {
+    "kcal": 35.0,
+    "protein": 3.4,
+    "carbs": 5.0,
+    "fat": 0.1,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 vaso",
+    "grams": 250.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "yogur_natural_entero",
+   "name": "Yogur natural entero",
+   "category": "lácteos",
+   "per100": {
+    "kcal": 61.0,
+    "protein": 3.5,
+    "carbs": 4.7,
+    "fat": 3.3,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 pote",
+    "grams": 170.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "yogur_griego_natural",
+   "name": "Yogur griego natural",
+   "category": "lácteos",
+   "per100": {
+    "kcal": 97.0,
+    "protein": 9.0,
+    "carbs": 3.9,
+    "fat": 5.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 pote",
+    "grams": 170.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "queso_paraguay",
+   "name": "Queso Paraguay",
+   "category": "lácteos",
+   "per100": {
+    "kcal": 290.0,
+    "protein": 20.0,
+    "carbs": 2.0,
+    "fat": 23.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 trozo",
+    "grams": 40.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "queso_mozzarella",
+   "name": "Queso mozzarella",
+   "category": "lácteos",
+   "per100": {
+    "kcal": 280.0,
+    "protein": 22.0,
+    "carbs": 2.2,
+    "fat": 20.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 30.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "queso_cottage",
+   "name": "Queso cottage",
+   "category": "lácteos",
+   "per100": {
+    "kcal": 98.0,
+    "protein": 11.0,
+    "carbs": 3.4,
+    "fat": 4.3,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1/2 taza",
+    "grams": 110.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "ricota",
+   "name": "Ricota",
+   "category": "lácteos",
+   "per100": {
+    "kcal": 174.0,
+    "protein": 11.0,
+    "carbs": 3.0,
+    "fat": 13.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "2 cucharadas",
+    "grams": 60.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "proteina_de_suero_whey",
+   "name": "Proteína de suero (whey)",
+   "category": "suplementos",
+   "per100": {
+    "kcal": 380.0,
+    "protein": 78.0,
+    "carbs": 8.0,
+    "fat": 5.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 scoop",
+    "grams": 30.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "mandioca_hervida",
+   "name": "Mandioca hervida",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 125.0,
+    "protein": 1.0,
+    "carbs": 30.0,
+    "fat": 0.3,
+    "fiber": 1.6
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 200.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "mandioca_frita",
+   "name": "Mandioca frita",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 330.0,
+    "protein": 1.5,
+    "carbs": 45.0,
+    "fat": 16.0,
+    "fiber": 2.0
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 150.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "arroz_blanco_cocido",
+   "name": "Arroz blanco cocido",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 130.0,
+    "protein": 2.7,
+    "carbs": 28.0,
+    "fat": 0.3,
+    "fiber": 0.4
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 160.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "arroz_integral_cocido",
+   "name": "Arroz integral cocido",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 123.0,
+    "protein": 2.7,
+    "carbs": 25.6,
+    "fat": 1.0,
+    "fiber": 1.6
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 160.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "fideos_cocidos",
+   "name": "Fideos cocidos",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 158.0,
+    "protein": 5.8,
+    "carbs": 31.0,
+    "fat": 0.9,
+    "fiber": 1.8
+   },
+   "portion": {
+    "name": "1 plato",
+    "grams": 200.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "pan_blanco",
+   "name": "Pan blanco",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 265.0,
+    "protein": 9.0,
+    "carbs": 49.0,
+    "fat": 3.2,
+    "fiber": 2.7
+   },
+   "portion": {
+    "name": "1 rebanada",
+    "grams": 30.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "pan_integral",
+   "name": "Pan integral",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 247.0,
+    "protein": 13.0,
+    "carbs": 41.0,
+    "fat": 3.4,
+    "fiber": 7.0
+   },
+   "portion": {
+    "name": "1 rebanada",
+    "grams": 30.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "galleta_galleta_dura",
+   "name": "Galleta (galleta dura)",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 410.0,
+    "protein": 10.0,
+    "carbs": 70.0,
+    "fat": 9.0,
+    "fiber": 2.5
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 25.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "avena_en_hojuelas",
+   "name": "Avena en hojuelas",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 389.0,
+    "protein": 16.9,
+    "carbs": 66.0,
+    "fat": 6.9,
+    "fiber": 10.6
+   },
+   "portion": {
+    "name": "1/2 taza",
+    "grams": 40.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "papa_hervida",
+   "name": "Papa hervida",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 87.0,
+    "protein": 1.9,
+    "carbs": 20.0,
+    "fat": 0.1,
+    "fiber": 1.8
+   },
+   "portion": {
+    "name": "1 mediana",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "batata_hervida",
+   "name": "Batata hervida",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 86.0,
+    "protein": 1.6,
+    "carbs": 20.0,
+    "fat": 0.1,
+    "fiber": 3.0
+   },
+   "portion": {
+    "name": "1 mediana",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "choclo_cocido",
+   "name": "Choclo cocido",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 96.0,
+    "protein": 3.4,
+    "carbs": 21.0,
+    "fat": 1.5,
+    "fiber": 2.4
+   },
+   "portion": {
+    "name": "1 choclo",
+    "grams": 100.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "harina_de_maiz_polenta_cocida",
+   "name": "Harina de maíz (polenta) cocida",
+   "category": "carbohidratos",
+   "per100": {
+    "kcal": 70.0,
+    "protein": 1.6,
+    "carbs": 15.0,
+    "fat": 0.3,
+    "fiber": 1.0
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 240.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "poroto_cocido",
+   "name": "Poroto cocido",
+   "category": "legumbres",
+   "per100": {
+    "kcal": 127.0,
+    "protein": 8.7,
+    "carbs": 22.8,
+    "fat": 0.5,
+    "fiber": 6.4
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 170.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "lentejas_cocidas",
+   "name": "Lentejas cocidas",
+   "category": "legumbres",
+   "per100": {
+    "kcal": 116.0,
+    "protein": 9.0,
+    "carbs": 20.0,
+    "fat": 0.4,
+    "fiber": 7.9
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 200.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "garbanzos_cocidos",
+   "name": "Garbanzos cocidos",
+   "category": "legumbres",
+   "per100": {
+    "kcal": 164.0,
+    "protein": 8.9,
+    "carbs": 27.4,
+    "fat": 2.6,
+    "fiber": 7.6
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 160.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "soja_cocida",
+   "name": "Soja cocida",
+   "category": "legumbres",
+   "per100": {
+    "kcal": 172.0,
+    "protein": 18.2,
+    "carbs": 8.4,
+    "fat": 9.0,
+    "fiber": 6.0
+   },
+   "portion": {
+    "name": "1/2 taza",
+    "grams": 90.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "locro_paraguayo",
+   "name": "Locro paraguayo",
+   "category": "platos",
+   "per100": {
+    "kcal": 110.0,
+    "protein": 5.0,
+    "carbs": 14.0,
+    "fat": 3.5,
+    "fiber": 2.0
+   },
+   "portion": {
+    "name": "1 plato",
+    "grams": 350.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "vori_vori_de_pollo",
+   "name": "Vori vori de pollo",
+   "category": "platos",
+   "per100": {
+    "kcal": 105.0,
+    "protein": 6.0,
+    "carbs": 11.0,
+    "fat": 4.0,
+    "fiber": 0.8
+   },
+   "portion": {
+    "name": "1 plato",
+    "grams": 350.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "sopa_paraguaya",
+   "name": "Sopa paraguaya",
+   "category": "platos",
+   "per100": {
+    "kcal": 290.0,
+    "protein": 9.0,
+    "carbs": 28.0,
+    "fat": 16.0,
+    "fiber": 1.5
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 120.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "chipa_almidon",
+   "name": "Chipa almidón",
+   "category": "panificados",
+   "per100": {
+    "kcal": 360.0,
+    "protein": 8.0,
+    "carbs": 45.0,
+    "fat": 16.0,
+    "fiber": 0.5
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 50.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "chipa_guasu",
+   "name": "Chipa guasu",
+   "category": "platos",
+   "per100": {
+    "kcal": 250.0,
+    "protein": 8.0,
+    "carbs": 25.0,
+    "fat": 13.0,
+    "fiber": 1.6
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 150.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "mbeju",
+   "name": "Mbejú",
+   "category": "panificados",
+   "per100": {
+    "kcal": 320.0,
+    "protein": 8.0,
+    "carbs": 38.0,
+    "fat": 15.0,
+    "fiber": 0.5
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 120.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "pastel_mandi_o",
+   "name": "Pastel mandi'o",
+   "category": "platos",
+   "per100": {
+    "kcal": 280.0,
+    "protein": 9.0,
+    "carbs": 32.0,
+    "fat": 13.0,
+    "fiber": 1.5
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 90.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "empanada_de_carne",
+   "name": "Empanada de carne",
+   "category": "platos",
+   "per100": {
+    "kcal": 280.0,
+    "protein": 10.0,
+    "carbs": 28.0,
+    "fat": 14.0,
+    "fiber": 1.5
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 100.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "empanada_de_pollo",
+   "name": "Empanada de pollo",
+   "category": "platos",
+   "per100": {
+    "kcal": 260.0,
+    "protein": 10.0,
+    "carbs": 27.0,
+    "fat": 12.0,
+    "fiber": 1.4
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 100.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "payagua_mascada",
+   "name": "Payagua mascada",
+   "category": "platos",
+   "per100": {
+    "kcal": 260.0,
+    "protein": 12.0,
+    "carbs": 24.0,
+    "fat": 13.0,
+    "fiber": 1.5
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 80.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "kiveve",
+   "name": "Kivevé",
+   "category": "platos",
+   "per100": {
+    "kcal": 210.0,
+    "protein": 6.0,
+    "carbs": 22.0,
+    "fat": 11.0,
+    "fiber": 2.0
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 200.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "so_o_apu_a_albondigas",
+   "name": "So'o apu'a (albóndigas)",
+   "category": "platos",
+   "per100": {
+    "kcal": 230.0,
+    "protein": 16.0,
+    "carbs": 8.0,
+    "fat": 15.0,
+    "fiber": 0.5
+   },
+   "portion": {
+    "name": "3 unidades",
+    "grams": 120.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "mbaipy_polenta_con_queso",
+   "name": "Mbaipy (polenta con queso)",
+   "category": "platos",
+   "per100": {
+    "kcal": 150.0,
+    "protein": 5.0,
+    "carbs": 18.0,
+    "fat": 6.5,
+    "fiber": 1.2
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 250.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "lomito_arabe",
+   "name": "Lomito arabe",
+   "category": "platos",
+   "per100": {
+    "kcal": 215.0,
+    "protein": 11.0,
+    "carbs": 22.0,
+    "fat": 9.0,
+    "fiber": 1.5
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 300.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "pizza_muzzarella",
+   "name": "Pizza muzzarella",
+   "category": "platos",
+   "per100": {
+    "kcal": 266.0,
+    "protein": 11.0,
+    "carbs": 33.0,
+    "fat": 10.0,
+    "fiber": 2.3
+   },
+   "portion": {
+    "name": "1 porción",
+    "grams": 110.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "hamburguesa_completa",
+   "name": "Hamburguesa completa",
+   "category": "platos",
+   "per100": {
+    "kcal": 250.0,
+    "protein": 13.0,
+    "carbs": 24.0,
+    "fat": 11.0,
+    "fiber": 1.5
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 220.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "ensalada_mixta_lechuga_tomate_cebolla",
+   "name": "Ensalada mixta (lechuga, tomate, cebolla)",
+   "category": "verduras",
+   "per100": {
+    "kcal": 20.0,
+    "protein": 1.0,
+    "carbs": 3.8,
+    "fat": 0.2,
+    "fiber": 1.6
+   },
+   "portion": {
+    "name": "1 plato",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "tomate",
+   "name": "Tomate",
+   "category": "verduras",
+   "per100": {
+    "kcal": 18.0,
+    "protein": 0.9,
+    "carbs": 3.9,
+    "fat": 0.2,
+    "fiber": 1.2
+   },
+   "portion": {
+    "name": "1 mediano",
+    "grams": 120.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "lechuga",
+   "name": "Lechuga",
+   "category": "verduras",
+   "per100": {
+    "kcal": 15.0,
+    "protein": 1.4,
+    "carbs": 2.9,
+    "fat": 0.2,
+    "fiber": 1.3
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 50.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "zanahoria_cruda",
+   "name": "Zanahoria cruda",
+   "category": "verduras",
+   "per100": {
+    "kcal": 41.0,
+    "protein": 0.9,
+    "carbs": 9.6,
+    "fat": 0.2,
+    "fiber": 2.8
+   },
+   "portion": {
+    "name": "1 mediana",
+    "grams": 60.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "zapallo_cocido",
+   "name": "Zapallo cocido",
+   "category": "verduras",
+   "per100": {
+    "kcal": 26.0,
+    "protein": 1.0,
+    "carbs": 6.5,
+    "fat": 0.1,
+    "fiber": 0.5
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 200.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "brocoli_cocido",
+   "name": "Brócoli cocido",
+   "category": "verduras",
+   "per100": {
+    "kcal": 35.0,
+    "protein": 2.4,
+    "carbs": 7.2,
+    "fat": 0.4,
+    "fiber": 3.3
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "espinaca_cocida",
+   "name": "Espinaca cocida",
+   "category": "verduras",
+   "per100": {
+    "kcal": 23.0,
+    "protein": 3.0,
+    "carbs": 3.8,
+    "fat": 0.3,
+    "fiber": 2.4
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 180.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "cebolla",
+   "name": "Cebolla",
+   "category": "verduras",
+   "per100": {
+    "kcal": 40.0,
+    "protein": 1.1,
+    "carbs": 9.3,
+    "fat": 0.1,
+    "fiber": 1.7
+   },
+   "portion": {
+    "name": "1 mediana",
+    "grams": 110.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "pimiento_morron",
+   "name": "Pimiento morrón",
+   "category": "verduras",
+   "per100": {
+    "kcal": 31.0,
+    "protein": 1.0,
+    "carbs": 6.0,
+    "fat": 0.3,
+    "fiber": 2.1
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 120.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "pepino",
+   "name": "Pepino",
+   "category": "verduras",
+   "per100": {
+    "kcal": 15.0,
+    "protein": 0.7,
+    "carbs": 3.6,
+    "fat": 0.1,
+    "fiber": 0.5
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 200.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "remolacha_cocida",
+   "name": "Remolacha cocida",
+   "category": "verduras",
+   "per100": {
+    "kcal": 44.0,
+    "protein": 1.7,
+    "carbs": 10.0,
+    "fat": 0.2,
+    "fiber": 2.0
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 100.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "banana",
+   "name": "Banana",
+   "category": "frutas",
+   "per100": {
+    "kcal": 89.0,
+    "protein": 1.1,
+    "carbs": 22.8,
+    "fat": 0.3,
+    "fiber": 2.6
+   },
+   "portion": {
+    "name": "1 mediana",
+    "grams": 120.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "manzana",
+   "name": "Manzana",
+   "category": "frutas",
+   "per100": {
+    "kcal": 52.0,
+    "protein": 0.3,
+    "carbs": 13.8,
+    "fat": 0.2,
+    "fiber": 2.4
+   },
+   "portion": {
+    "name": "1 mediana",
+    "grams": 180.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "naranja",
+   "name": "Naranja",
+   "category": "frutas",
+   "per100": {
+    "kcal": 47.0,
+    "protein": 0.9,
+    "carbs": 11.8,
+    "fat": 0.1,
+    "fiber": 2.4
+   },
+   "portion": {
+    "name": "1 mediana",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "mandarina",
+   "name": "Mandarina",
+   "category": "frutas",
+   "per100": {
+    "kcal": 53.0,
+    "protein": 0.8,
+    "carbs": 13.3,
+    "fat": 0.3,
+    "fiber": 1.8
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 90.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "mamon_papaya",
+   "name": "Mamón (papaya)",
+   "category": "frutas",
+   "per100": {
+    "kcal": 43.0,
+    "protein": 0.5,
+    "carbs": 10.8,
+    "fat": 0.3,
+    "fiber": 1.7
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 145.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "mango",
+   "name": "Mango",
+   "category": "frutas",
+   "per100": {
+    "kcal": 60.0,
+    "protein": 0.8,
+    "carbs": 15.0,
+    "fat": 0.4,
+    "fiber": 1.6
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 165.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "pina_anana",
+   "name": "Piña (ananá)",
+   "category": "frutas",
+   "per100": {
+    "kcal": 50.0,
+    "protein": 0.5,
+    "carbs": 13.0,
+    "fat": 0.1,
+    "fiber": 1.4
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 165.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "sandia",
+   "name": "Sandía",
+   "category": "frutas",
+   "per100": {
+    "kcal": 30.0,
+    "protein": 0.6,
+    "carbs": 7.6,
+    "fat": 0.2,
+    "fiber": 0.4
+   },
+   "portion": {
+    "name": "1 tajada",
+    "grams": 280.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "frutilla",
+   "name": "Frutilla",
+   "category": "frutas",
+   "per100": {
+    "kcal": 32.0,
+    "protein": 0.7,
+    "carbs": 7.7,
+    "fat": 0.3,
+    "fiber": 2.0
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 150.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "guayaba",
+   "name": "Guayaba",
+   "category": "frutas",
+   "per100": {
+    "kcal": 68.0,
+    "protein": 2.6,
+    "carbs": 14.3,
+    "fat": 1.0,
+    "fiber": 5.4
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 55.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "mburucuya_maracuya",
+   "name": "Mburucuyá (maracuyá)",
+   "category": "frutas",
+   "per100": {
+    "kcal": 97.0,
+    "protein": 2.2,
+    "carbs": 23.0,
+    "fat": 0.7,
+    "fiber": 10.4
+   },
+   "portion": {
+    "name": "1 unidad",
+    "grams": 20.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "palta",
+   "name": "Palta",
+   "category": "frutas",
+   "per100": {
+    "kcal": 160.0,
+    "protein": 2.0,
+    "carbs": 8.5,
+    "fat": 14.7,
+    "fiber": 6.7
+   },
+   "portion": {
+    "name": "1/2 unidad",
+    "grams": 100.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "aceite_de_oliva",
+   "name": "Aceite de oliva",
+   "category": "grasas",
+   "per100": {
+    "kcal": 884.0,
+    "protein": 0.0,
+    "carbs": 0.0,
+    "fat": 100.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 cucharada",
+    "grams": 13.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "aceite_de_soja",
+   "name": "Aceite de soja",
+   "category": "grasas",
+   "per100": {
+    "kcal": 884.0,
+    "protein": 0.0,
+    "carbs": 0.0,
+    "fat": 100.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 cucharada",
+    "grams": 13.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "manteca",
+   "name": "Manteca",
+   "category": "grasas",
+   "per100": {
+    "kcal": 717.0,
+    "protein": 0.9,
+    "carbs": 0.1,
+    "fat": 81.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 cucharadita",
+    "grams": 5.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "mani_tostado",
+   "name": "Maní tostado",
+   "category": "grasas",
+   "per100": {
+    "kcal": 585.0,
+    "protein": 24.0,
+    "carbs": 21.0,
+    "fat": 50.0,
+    "fiber": 8.0
+   },
+   "portion": {
+    "name": "1 puñado",
+    "grams": 30.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "mantequilla_de_mani",
+   "name": "Mantequilla de maní",
+   "category": "grasas",
+   "per100": {
+    "kcal": 588.0,
+    "protein": 25.0,
+    "carbs": 20.0,
+    "fat": 50.0,
+    "fiber": 6.0
+   },
+   "portion": {
+    "name": "1 cucharada",
+    "grams": 16.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "almendras",
+   "name": "Almendras",
+   "category": "grasas",
+   "per100": {
+    "kcal": 579.0,
+    "protein": 21.0,
+    "carbs": 21.6,
+    "fat": 50.0,
+    "fiber": 12.5
+   },
+   "portion": {
+    "name": "1 puñado",
+    "grams": 28.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "nueces",
+   "name": "Nueces",
+   "category": "grasas",
+   "per100": {
+    "kcal": 654.0,
+    "protein": 15.0,
+    "carbs": 14.0,
+    "fat": 65.0,
+    "fiber": 6.7
+   },
+   "portion": {
+    "name": "1 puñado",
+    "grams": 28.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "semillas_de_chia",
+   "name": "Semillas de chía",
+   "category": "grasas",
+   "per100": {
+    "kcal": 486.0,
+    "protein": 16.5,
+    "carbs": 42.0,
+    "fat": 30.7,
+    "fiber": 34.4
+   },
+   "portion": {
+    "name": "1 cucharada",
+    "grams": 12.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "mayonesa",
+   "name": "Mayonesa",
+   "category": "grasas",
+   "per100": {
+    "kcal": 680.0,
+    "protein": 1.0,
+    "carbs": 0.6,
+    "fat": 75.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 cucharada",
+    "grams": 14.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "azucar",
+   "name": "Azúcar",
+   "category": "otros",
+   "per100": {
+    "kcal": 387.0,
+    "protein": 0.0,
+    "carbs": 100.0,
+    "fat": 0.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 cucharadita",
+    "grams": 5.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "miel",
+   "name": "Miel",
+   "category": "otros",
+   "per100": {
+    "kcal": 304.0,
+    "protein": 0.3,
+    "carbs": 82.0,
+    "fat": 0.0,
+    "fiber": 0.2
+   },
+   "portion": {
+    "name": "1 cucharada",
+    "grams": 21.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "dulce_de_leche",
+   "name": "Dulce de leche",
+   "category": "otros",
+   "per100": {
+    "kcal": 315.0,
+    "protein": 6.8,
+    "carbs": 55.0,
+    "fat": 7.5,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 cucharada",
+    "grams": 20.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "mermelada",
+   "name": "Mermelada",
+   "category": "otros",
+   "per100": {
+    "kcal": 250.0,
+    "protein": 0.4,
+    "carbs": 62.0,
+    "fat": 0.1,
+    "fiber": 1.0
+   },
+   "portion": {
+    "name": "1 cucharada",
+    "grams": 20.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "chocolate_con_leche",
+   "name": "Chocolate con leche",
+   "category": "otros",
+   "per100": {
+    "kcal": 535.0,
+    "protein": 7.7,
+    "carbs": 59.0,
+    "fat": 30.0,
+    "fiber": 3.4
+   },
+   "portion": {
+    "name": "1 barrita",
+    "grams": 25.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "galletitas_dulces",
+   "name": "Galletitas dulces",
+   "category": "otros",
+   "per100": {
+    "kcal": 470.0,
+    "protein": 6.0,
+    "carbs": 68.0,
+    "fat": 19.0,
+    "fiber": 2.0
+   },
+   "portion": {
+    "name": "4 unidades",
+    "grams": 30.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "cocido_yerba_con_leche_y_azucar",
+   "name": "Cocido (yerba con leche y azúcar)",
+   "category": "bebidas",
+   "per100": {
+    "kcal": 55.0,
+    "protein": 1.6,
+    "carbs": 8.5,
+    "fat": 1.6,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 250.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "terere_sin_azucar",
+   "name": "Tereré sin azúcar",
+   "category": "bebidas",
+   "per100": {
+    "kcal": 1.0,
+    "protein": 0.0,
+    "carbs": 0.2,
+    "fat": 0.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 guampa",
+    "grams": 250.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "mate_cocido_sin_azucar",
+   "name": "Mate cocido sin azúcar",
+   "category": "bebidas",
+   "per100": {
+    "kcal": 2.0,
+    "protein": 0.0,
+    "carbs": 0.3,
+    "fat": 0.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 250.0
+   },
+   "paraguay": true
+  },
+  {
+   "id": "jugo_de_naranja_natural",
+   "name": "Jugo de naranja natural",
+   "category": "bebidas",
+   "per100": {
+    "kcal": 45.0,
+    "protein": 0.7,
+    "carbs": 10.4,
+    "fat": 0.2,
+    "fiber": 0.2
+   },
+   "portion": {
+    "name": "1 vaso",
+    "grams": 250.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "gaseosa_comun",
+   "name": "Gaseosa común",
+   "category": "bebidas",
+   "per100": {
+    "kcal": 42.0,
+    "protein": 0.0,
+    "carbs": 10.6,
+    "fat": 0.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 vaso",
+    "grams": 250.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "gaseosa_sin_azucar",
+   "name": "Gaseosa sin azúcar",
+   "category": "bebidas",
+   "per100": {
+    "kcal": 0.0,
+    "protein": 0.0,
+    "carbs": 0.0,
+    "fat": 0.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 vaso",
+    "grams": 250.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "cerveza",
+   "name": "Cerveza",
+   "category": "bebidas",
+   "per100": {
+    "kcal": 43.0,
+    "protein": 0.5,
+    "carbs": 3.6,
+    "fat": 0.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 lata",
+    "grams": 350.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "cafe_negro",
+   "name": "Café negro",
+   "category": "bebidas",
+   "per100": {
+    "kcal": 2.0,
+    "protein": 0.3,
+    "carbs": 0.0,
+    "fat": 0.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 taza",
+    "grams": 240.0
+   },
+   "paraguay": false
+  },
+  {
+   "id": "agua",
+   "name": "Agua",
+   "category": "bebidas",
+   "per100": {
+    "kcal": 0.0,
+    "protein": 0.0,
+    "carbs": 0.0,
+    "fat": 0.0,
+    "fiber": 0.0
+   },
+   "portion": {
+    "name": "1 vaso",
+    "grams": 250.0
+   },
+   "paraguay": false
+  }
+ ]
+}
